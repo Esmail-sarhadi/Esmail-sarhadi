@@ -1,0 +1,68 @@
+name: Refresh profile
+
+# Rebuilds data/profile.json and every generated graphic from the GitHub API,
+# then commits the result only if something actually changed.
+on:
+  schedule:
+    - cron: "17 3 * * *"      # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install tooling
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+          python -m pip install --quiet pillow fonttools
+
+      - name: Fetch live data
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_data.py
+
+      - name: Verify the editorial layer against the data
+        run: python scripts/verify.py
+
+      - name: Regenerate graphics and README blocks
+        run: |
+          python scripts/gen_hero.py
+          python scripts/gen_cards.py
+          python scripts/gen_skills.py
+          python scripts/gen_activity.py
+          python scripts/gen_panels.py
+          python scripts/build.py
+
+      - name: Check generated SVGs are well-formed
+        run: python scripts/verify.py --xml
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- data assets README.md README_fa.md; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data assets README.md README_fa.md
+          git commit -m "chore: refresh profile data and graphics [skip ci]"
+          git push

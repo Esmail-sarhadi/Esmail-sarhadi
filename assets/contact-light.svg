@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" width="1280" height="250" role="img" aria-label="Contact: email, LinkedIn, website and X.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FBF6EE"/><stop offset="100%" stop-color="#E6DAC8"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#A86A22" stop-opacity="0.34"/><stop offset="100%" stop-color="#A86A22" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+<linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="rgba(255,255,255,.95)"/><stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="strand" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A86A22" stop-opacity="0"/><stop offset="0.5%" stop-color="#C98A3F"/><stop offset="1%" stop-color="#B9572F" stop-opacity="0"/></linearGradient>
+<pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#B9A58C" opacity="0.42"/></pattern>
+<clipPath id="c"><rect width="1280" height="250" rx="22"/></clipPath>
+</defs>
+<style>.mono{font-family:Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace}.sans{font-family:'Segoe UI', Roboto, 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}.disp{font-family:Bahnschrift, 'Segoe UI', 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}
+@keyframes rise { from { opacity:0; transform: translateY(12px) } to { opacity:1; transform:none } }
+@keyframes dash { to { stroke-dashoffset: -36 } }
+@keyframes glow { 0%,100% { opacity:.5 } 50% { opacity:1 } }
+@keyframes ring { 0% { opacity:.7; transform: scale(.6) } 100% { opacity:0; transform: scale(1.9) } }
+.a { animation: rise .7s cubic-bezier(.2,.8,.2,1) both }
+.wire { stroke-dasharray:6 12; animation: dash 1.8s linear infinite }
+.glow { animation: glow 2.4s ease-in-out infinite }
+.ring { transform-origin: center; transform-box: fill-box; animation: ring 2.6s cubic-bezier(.2,.6,.4,1) infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .ring { opacity:0 } }
+</style>
+<g clip-path="url(#c)">
+<rect width="1280" height="250" fill="url(#bg)"/>
+<rect width="1280" height="250" fill="url(#p)"/>
+<ellipse cx="1140" cy="10" rx="420" ry="220" fill="url(#gl)"/>
+<g fill="none" stroke-linecap="round" opacity="0.6"><path class="wire" d="M-40 212 C 260 120, 520 268, 760 196 S 1180 110, 1340 190" stroke="url(#strand)" stroke-width="2"/></g>
+<g class="a">
+<text class="mono" x="34" y="54" fill="#A86A22" font-size="11.5" letter-spacing="3">ESTABLISH UPLINK</text>
+<text class="mono" x="34" y="106" fill="#1C1612" font-size="36" font-weight="700">Let's build something that</text>
+<text class="mono" x="34" y="150" fill="#A86A22" font-size="36" font-weight="700">survives the field.</text>
+<text class="sans" x="34" y="186" fill="#5A4A3E" font-size="13.5">Embedded firmware · Industrial automation · Modbus / SCADA integration · LoRa networks · IoT products</text>
+<g class="a" style="animation-delay:.2s"><circle class="glow" cx="40" cy="216" r="5" fill="#3D8A66"/><text class="mono" x="56" y="221" fill="#5A4A3E" font-size="12" letter-spacing="1.6">OPEN TO REMOTE AND ON-SITE WORK  ·  IRAN (UTC+3:30)</text></g>
+</g>
+<g class="a" style="animation-delay:0.3s">
+<rect x="700" y="58" width="270" height="60" rx="16" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="700" y="50" width="270" height="60" rx="16" fill="#FFFCF6" fill-opacity="0.88"/><rect x="700" y="50" width="270" height="60" rx="16" fill="url(#glassHi)"/><rect x="700.5" y="50.5" width="269" height="59" rx="15.5" fill="none" stroke="#B9A58C"/><path d="M714 51.2 H956" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle class="glow" style="animation-delay:0.0s" cx="724" cy="80" r="5" fill="#A86A22"/><text class="mono" x="742" y="75" fill="#A86A22" font-size="10.5" letter-spacing="2.2" font-weight="700">EMAIL</text><text class="mono" x="742" y="93" fill="#1C1612" font-size="12.5">sarhadiesmail@gmail.com</text></g>
+<g class="a" style="animation-delay:0.4s">
+<rect x="986" y="58" width="270" height="60" rx="16" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="986" y="50" width="270" height="60" rx="16" fill="#FFFCF6" fill-opacity="0.88"/><rect x="986" y="50" width="270" height="60" rx="16" fill="url(#glassHi)"/><rect x="986.5" y="50.5" width="269" height="59" rx="15.5" fill="none" stroke="#B9A58C"/><path d="M1000 51.2 H1242" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle class="glow" style="animation-delay:0.3s" cx="1010" cy="80" r="5" fill="#B9572F"/><text class="mono" x="1028" y="75" fill="#B9572F" font-size="10.5" letter-spacing="2.2" font-weight="700">LINKEDIN</text><text class="mono" x="1028" y="93" fill="#1C1612" font-size="12.5">in/esmail-sarhadi</text></g>
+<g class="a" style="animation-delay:0.5s">
+<rect x="700" y="134" width="270" height="60" rx="16" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="700" y="126" width="270" height="60" rx="16" fill="#FFFCF6" fill-opacity="0.88"/><rect x="700" y="126" width="270" height="60" rx="16" fill="url(#glassHi)"/><rect x="700.5" y="126.5" width="269" height="59" rx="15.5" fill="none" stroke="#B9A58C"/><path d="M714 127.2 H956" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle class="glow" style="animation-delay:0.6s" cx="724" cy="156" r="5" fill="#3D8A66"/><text class="mono" x="742" y="151" fill="#3D8A66" font-size="10.5" letter-spacing="2.2" font-weight="700">WEBSITE</text><text class="mono" x="742" y="169" fill="#1C1612" font-size="12.5">esmailsarhadi.mycvresume.ir</text></g>
+<g class="a" style="animation-delay:0.6s">
+<rect x="986" y="134" width="270" height="60" rx="16" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="986" y="126" width="270" height="60" rx="16" fill="#FFFCF6" fill-opacity="0.88"/><rect x="986" y="126" width="270" height="60" rx="16" fill="url(#glassHi)"/><rect x="986.5" y="126.5" width="269" height="59" rx="15.5" fill="none" stroke="#B9A58C"/><path d="M1000 127.2 H1242" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle class="glow" style="animation-delay:0.9s" cx="1010" cy="156" r="5" fill="#7C5A9C"/><text class="mono" x="1028" y="151" fill="#7C5A9C" font-size="10.5" letter-spacing="2.2" font-weight="700">X</text><text class="mono" x="1028" y="169" fill="#1C1612" font-size="12.5">@esmail62535258</text></g>
+<rect x="0.75" y="0.75" width="1278.5" height="248.5" rx="21.5" fill="none" stroke="#B9A58C" stroke-width="1.5"/>
+</g></svg>

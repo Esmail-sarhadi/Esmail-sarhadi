@@ -1,279 +1,201 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Esmail Sarhadi - Embedded Systems and Industrial IoT Engineer">
-  <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#070C16"/>
-      <stop offset="55%" stop-color="#050810"/>
-      <stop offset="100%" stop-color="#03050A"/>
-    </linearGradient>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Firmware that survives the field. Esmail Sarhadi, embedded systems and industrial IoT engineer. 76 public projects, 241 GitHub stars.">
+<defs>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#1E4A78" opacity="0.42"/></pattern><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#14304F" stroke-width="1" opacity="0.7"/></pattern>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2A1D16"/><stop offset="45%" stop-color="#0E0B0A"/><stop offset="100%" stop-color="#0B0908"/></linearGradient>
+<radialGradient id="gA" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#D98A4A" stop-opacity="0.75"/><stop offset="45%" stop-color="#D98A4A" stop-opacity="0.22499999999999998"/><stop offset="100%" stop-color="#D98A4A" stop-opacity="0"/></radialGradient>
+<radialGradient id="gB" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#7A4A3A" stop-opacity="0.6000000000000001"/><stop offset="100%" stop-color="#7A4A3A" stop-opacity="0"/></radialGradient>
+<radialGradient id="gC" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#E9B872" stop-opacity="0.26249999999999996"/><stop offset="100%" stop-color="#E9B872" stop-opacity="0"/></radialGradient>
+<linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="rgba(255,255,255,.28)"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="1%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="rimSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/><stop offset="1%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="spark" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F6D7A4"/><stop offset="1%" stop-color="#E08A5A"/></linearGradient>
+<linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0"><stop class="n0" offset="0" stop-color="#F6D7A4"/><stop offset="0.52" stop-color="#F4EDE2"/><stop offset="1" stop-color="#E08A5A"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="rgba(255,236,210,.30)" opacity="0.55"/></pattern>
+<clipPath id="frame"><rect width="1280" height="400" rx="22"/></clipPath>
+</defs>
+<style>.mono{font-family:Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace}.sans{font-family:'Segoe UI', Roboto, 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}.disp{font-family:Bahnschrift, 'Segoe UI', 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}
+    @keyframes rise   { from { opacity:0; transform: translate3d(0,14px,0) } to { opacity:1; transform:none } }
+    @keyframes drift  { from { transform: translate3d(0,0,0) } to { transform: translate3d(-40px,30px,0) } }
+    @keyframes drift2 { from { transform: translate3d(0,0,0) } to { transform: translate3d(50px,-24px,0) } }
+    @keyframes flow   { to { stroke-dashoffset: -156 } }
+    @keyframes floor  { to { background-position: 0 0 } }
+    @keyframes t1     { 0%,2% { width:0 } 20%,100% { width:245px } }
+    @keyframes t2     { 0%,22% { width:0 } 46%,100% { width:360px } }
+    @keyframes swap   { 0%,50% { opacity:0 } 54%,76% { opacity:1 } 82%,100% { opacity:0 } }
+    @keyframes swapout{ 0%,50% { opacity:1 } 54%,76% { opacity:0 } 82%,100% { opacity:1 } }
+    @keyframes caret  { 0%,49% { opacity:1 } 50%,100% { opacity:0 } }
+    @keyframes c1     { 0%,1.5% { transform:translateX(0); opacity:1 } 20% { transform:translateX(241px); opacity:1 } 21%,100% { transform:translateX(241px); opacity:0 } }
+    @keyframes c2     { 0%,21.5% { transform:translateX(0); opacity:0 } 22% { opacity:1 } 46% { transform:translateX(356px); opacity:1 } 47%,100% { transform:translateX(356px); opacity:0 } }
+    @keyframes ping   { 0% { opacity:.7 } 100% { opacity:0; transform: scale(2.4) } }
+    @keyframes sheen  { 0%,100% { stop-color:#F6D7A4 } 50% { stop-color:#E08A5A } }
+    @keyframes draw   { to { stroke-dashoffset:0 } }
+    @keyframes pulse  { 0%,100% { opacity:.55 } 50% { opacity:1 } }
 
-    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00E5FF">
-        <animate attributeName="stop-color" values="#00E5FF;#7CFFB2;#00E5FF" dur="7s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="45%" stop-color="#EAF6FF"/>
-      <stop offset="100%" stop-color="#00E5FF">
-        <animate attributeName="stop-color" values="#00E5FF;#B388FF;#00E5FF" dur="7s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-
-    <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1728"/>
-      <stop offset="100%" stop-color="#061020"/>
-    </linearGradient>
-
-    <linearGradient id="busGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#00E5FF" stop-opacity="0.75"/>
-      <stop offset="80%" stop-color="#00E5FF" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
-    </linearGradient>
-
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.30"/>
-      <stop offset="60%" stop-color="#00E5FF" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
-    </radialGradient>
-
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#122544" stroke-width="1" opacity="0.6"/>
-    </pattern>
-
-    <pattern id="dotgrid" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="0.8" fill="#1B3358" opacity="0.5"/>
-    </pattern>
-
-    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-
-    <filter id="tight" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.2" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-
-    <clipPath id="frame"><rect x="0" y="0" width="1200" height="360" rx="0"/></clipPath>
-  </defs>
-
-  <style>
-    .mono  { font-family: Consolas, Menlo, 'DejaVu Sans Mono', 'Courier New', monospace; }
-    .sans  { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
-
-    @keyframes blink   { 0%,46%{opacity:1} 50%,96%{opacity:0.12} 100%{opacity:1} }
-    @keyframes blink2  { 0%,18%{opacity:1} 22%,100%{opacity:0.15} }
-    @keyframes spin    { to { transform: rotate(360deg); } }
-    @keyframes spinR   { to { transform: rotate(-360deg); } }
-    @keyframes sweep   { 0%{transform:translateX(-240px)} 100%{transform:translateX(1240px)} }
-    @keyframes corep   { 0%,100%{opacity:0.35; transform:scale(0.86)} 50%{opacity:1; transform:scale(1.06)} }
-    @keyframes trace   { to { stroke-dashoffset: -400; } }
-    @keyframes floaty  { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
-    @keyframes barp    { 0%,100%{opacity:0.25} 50%{opacity:1} }
-
-    .blink   { animation: blink 2.4s steps(1,end) infinite; }
-    .blink2  { animation: blink2 1.6s steps(1,end) infinite; }
-    .ring1   { animation: spin 26s linear infinite; transform-origin: 175px 180px; }
-    .ring2   { animation: spinR 16s linear infinite; transform-origin: 175px 180px; }
-    .sweep   { animation: sweep 6.5s linear infinite; }
-    .core    { animation: corep 2.6s ease-in-out infinite; transform-origin: 175px 180px; }
-    .trace   { stroke-dasharray: 26 74; animation: trace 3.4s linear infinite; }
-    .floaty  { animation: floaty 6s ease-in-out infinite; }
-    .bar     { animation: barp 1.5s ease-in-out infinite; }
-  </style>
-
-  <g clip-path="url(#frame)">
-    <!-- background -->
-    <rect width="1200" height="360" fill="url(#bgGrad)"/>
-    <rect width="1200" height="360" fill="url(#dotgrid)"/>
-    <rect x="0" y="0" width="1200" height="360" fill="url(#grid)" opacity="0.5"/>
-
-    <!-- ambient glows -->
-    <ellipse cx="175" cy="180" rx="290" ry="230" fill="url(#glow)"/>
-    <ellipse cx="1010" cy="330" rx="360" ry="180" fill="url(#glow)" opacity="0.55"/>
-
-    <!-- moving scan sweep -->
-    <g opacity="0.35">
-      <rect class="sweep" x="0" y="0" width="150" height="360" fill="url(#busGrad)" opacity="0.16"/>
-    </g>
-
-    <!-- ============ CIRCUIT BUSES ============ -->
-    <g opacity="0.9">
-      <!-- top bus -->
-      <path d="M0 46 H300 L332 78 H1200" fill="none" stroke="#14304F" stroke-width="1.4"/>
-      <path d="M0 46 H300 L332 78 H1200" fill="none" stroke="url(#busGrad)" stroke-width="1.4" class="trace"/>
-      <!-- bottom bus -->
-      <path d="M0 318 H210 L240 288 H1200" fill="none" stroke="#14304F" stroke-width="1.4"/>
-      <path d="M0 318 H210 L240 288 H1200" fill="none" stroke="url(#busGrad)" stroke-width="1.4" class="trace"/>
-      <!-- mid right bus -->
-      <path d="M1200 120 H900 L872 148 H620" fill="none" stroke="#14304F" stroke-width="1.2"/>
-      <path d="M1200 120 H900 L872 148 H620" fill="none" stroke="url(#busGrad)" stroke-width="1.2" class="trace"/>
-
-      <!-- vias -->
-      <g fill="#0E2138" stroke="#1E4A78" stroke-width="1.2">
-        <circle cx="300" cy="46" r="4"/><circle cx="900" cy="120" r="4"/>
-        <circle cx="210" cy="318" r="4"/><circle cx="620" cy="148" r="3.4"/>
-      </g>
-
-      <!-- data pulses -->
-      <circle r="3.2" fill="#7CFFB2" filter="url(#tight)" opacity="0.95">
-        <animateMotion dur="5.2s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"
-                       path="M0 46 H300 L332 78 H1200"/>
-      </circle>
-      <circle r="3.2" fill="#00E5FF" filter="url(#tight)" opacity="0.95">
-        <animateMotion dur="7.4s" begin="1.6s" repeatCount="indefinite" path="M0 318 H210 L240 288 H1200"/>
-      </circle>
-      <circle r="2.8" fill="#B388FF" filter="url(#tight)" opacity="0.9">
-        <animateMotion dur="6.1s" begin="0.8s" repeatCount="indefinite" path="M1200 120 H900 L872 148 H620"/>
-      </circle>
-    </g>
-
-    <!-- ============ CHIP EMBLEM ============ -->
-    <g class="floaty">
-      <!-- rotating rings -->
-      <circle class="ring1" cx="175" cy="180" r="118" fill="none" stroke="#1B3F68" stroke-width="1" stroke-dasharray="6 12"/>
-      <circle class="ring2" cx="175" cy="180" r="98" fill="none" stroke="#123354" stroke-width="1" stroke-dasharray="2 9"/>
-
-      <!-- pins -->
-      <g fill="#1E4A78">
-        <rect x="104" y="132" width="18" height="6" rx="2"/>
-        <rect x="104" y="158" width="18" height="6" rx="2"/>
-        <rect x="104" y="184" width="18" height="6" rx="2"/>
-        <rect x="104" y="210" width="18" height="6" rx="2"/>
-        <rect x="104" y="236" width="18" height="6" rx="2"/>
-        <rect x="228" y="132" width="18" height="6" rx="2"/>
-        <rect x="228" y="158" width="18" height="6" rx="2"/>
-        <rect x="228" y="184" width="18" height="6" rx="2"/>
-        <rect x="228" y="210" width="18" height="6" rx="2"/>
-        <rect x="228" y="236" width="18" height="6" rx="2"/>
-        <rect x="151" y="80" width="6" height="18" rx="2"/>
-        <rect x="175" y="80" width="6" height="18" rx="2"/>
-        <rect x="199" y="80" width="6" height="18" rx="2"/>
-        <rect x="151" y="262" width="6" height="18" rx="2"/>
-        <rect x="175" y="262" width="6" height="18" rx="2"/>
-        <rect x="199" y="262" width="6" height="18" rx="2"/>
-      </g>
-
-      <!-- die -->
-      <rect x="122" y="98" width="106" height="164" rx="14" fill="url(#chipGrad)" stroke="#2A6FA8" stroke-width="1.6"/>
-      <rect x="132" y="108" width="86" height="144" rx="9" fill="none" stroke="#153A5E" stroke-width="1"/>
-
-      <!-- notch -->
-      <circle cx="175" cy="112" r="6" fill="#050810" stroke="#2A6FA8" stroke-width="1.2"/>
-
-      <!-- core pulse -->
-      <circle class="core" cx="175" cy="180" r="34" fill="#00E5FF" opacity="0.22" filter="url(#soft)"/>
-      <circle cx="175" cy="180" r="24" fill="none" stroke="#00E5FF" stroke-width="1.4" opacity="0.8"/>
-      <circle cx="175" cy="180" r="15" fill="none" stroke="#7CFFB2" stroke-width="1.2" opacity="0.7"/>
-      <circle cx="175" cy="180" r="5.5" fill="#7CFFB2" filter="url(#tight)"/>
-
-      <!-- die traces -->
-      <g stroke="#1E5C8C" stroke-width="1.1" fill="none" opacity="0.9">
-        <path d="M141 128 H175 V164"/>
-        <path d="M209 128 H175 V164"/>
-        <path d="M141 232 H175 V196"/>
-        <path d="M209 232 H175 V196"/>
-      </g>
-      <g fill="#1E5C8C">
-        <rect x="138" y="125" width="6" height="6" rx="1"/>
-        <rect x="206" y="125" width="6" height="6" rx="1"/>
-        <rect x="138" y="229" width="6" height="6" rx="1"/>
-        <rect x="206" y="229" width="6" height="6" rx="1"/>
-      </g>
-
-      <!-- signal bars -->
-      <g>
-        <rect class="bar" x="141" y="248" width="4" height="8" fill="#00E5FF" style="animation-delay:0s"/>
-        <rect class="bar" x="149" y="244" width="4" height="12" fill="#00E5FF" style="animation-delay:.15s"/>
-        <rect class="bar" x="157" y="240" width="4" height="16" fill="#7CFFB2" style="animation-delay:.3s"/>
-        <rect class="bar" x="165" y="244" width="4" height="12" fill="#7CFFB2" style="animation-delay:.45s"/>
-      </g>
-    </g>
-
-    <!-- ============ TEXT BLOCK ============ -->
-    <g transform="translate(348,0)">
-      <!-- status line -->
-      <g>
-        <circle class="blink" cx="0" cy="66" r="4.5" fill="#7CFFB2" filter="url(#tight)"/>
-        <text class="mono" x="16" y="71" fill="#5C89B8" font-size="14" letter-spacing="2.6">SYSTEM ONLINE</text>
-        <text class="mono" x="176" y="71" fill="#1F4A73" font-size="14" letter-spacing="2.6">//</text>
-        <text class="mono" x="204" y="71" fill="#5C89B8" font-size="14" letter-spacing="2.6">ZAHEDAN, IRAN</text>
-        <text class="mono" x="392" y="71" fill="#1F4A73" font-size="14" letter-spacing="2.6">//</text>
-        <text class="mono" x="420" y="71" fill="#5C89B8" font-size="14" letter-spacing="2.6">EST. 2018</text>
-      </g>
-
-      <!-- name -->
-      <text class="mono" x="-2" y="152" fill="url(#nameGrad)" font-size="56" font-weight="700" letter-spacing="5.5">ESMAIL SARHADI</text>
-
-      <!-- rule -->
-      <rect x="0" y="172" width="700" height="1.4" fill="#1B3F68"/>
-      <rect x="0" y="172" width="120" height="1.4" fill="#00E5FF">
-        <animate attributeName="x" values="0;580;0" dur="9s" repeatCount="indefinite"/>
-      </rect>
-
-      <!-- role -->
-      <text class="sans" x="0" y="204" fill="#8FB6D9" font-size="19" letter-spacing="1.2">Embedded Systems Engineer</text>
-      <text class="mono" x="0" y="230" fill="#3E6E9C" font-size="17" letter-spacing="1.2">//</text>
-      <text class="sans" x="24" y="230" fill="#8FB6D9" font-size="19" letter-spacing="1.2">Industrial IoT &amp; Automation</text>
-
-      <!-- spec chips -->
-      <g class="mono" font-size="13" letter-spacing="1.6">
-        <g>
-          <rect x="0" y="252" width="86" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="14" y="269" fill="#7FB2DC">ESP32</text>
-        </g>
-        <g>
-          <rect x="94" y="252" width="92" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="108" y="269" fill="#7FB2DC">STM32</text>
-        </g>
-        <g>
-          <rect x="194" y="252" width="94" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="208" y="269" fill="#7FB2DC">MODBUS</text>
-        </g>
-        <g>
-          <rect x="296" y="252" width="72" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="310" y="269" fill="#7FB2DC">MQTT</text>
-        </g>
-        <g>
-          <rect x="376" y="252" width="70" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="390" y="269" fill="#7FB2DC">LoRa</text>
-        </g>
-        <g>
-          <rect x="454" y="252" width="66" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="468" y="269" fill="#7FB2DC">SNMP</text>
-        </g>
-        <g>
-          <rect x="528" y="252" width="104" height="26" rx="13" fill="#08182A" stroke="#1E4A78"/>
-          <text x="542" y="269" fill="#7FB2DC">IEC 60870</text>
-        </g>
-      </g>
-
-      <!-- right-side telemetry -->
-      <g transform="translate(700,60)">
-        <rect x="0" y="0" width="140" height="118" rx="8" fill="#061020" stroke="#14304F" opacity="0.95"/>
-        <text class="mono" x="12" y="20" fill="#3E6E9C" font-size="11" letter-spacing="1.4">TELEMETRY</text>
-        <g stroke="#0F2A46" stroke-width="1">
-          <line x1="12" y1="30" x2="128" y2="30"/>
-        </g>
-        <text class="mono" x="12" y="48" fill="#7CFFB2" font-size="11">CPU</text>
-        <text class="mono" x="112" y="48" fill="#7CFFB2" font-size="11">OK</text>
-        <text class="mono" x="12" y="66" fill="#7CFFB2" font-size="11">RF</text>
-        <text class="mono" x="112" y="66" fill="#7CFFB2" font-size="11">OK</text>
-        <text class="mono" x="12" y="84" fill="#7FB2DC" font-size="11">BUS</text>
-        <text class="mono" x="106" y="84" fill="#7FB2DC" font-size="11">485</text>
-        <text class="mono" x="12" y="102" fill="#5C89B8" font-size="11">UPTIME</text>
-        <text class="mono" x="82" y="102" fill="#5C89B8" font-size="11">99.9%</text>
-        <circle class="blink2" cx="132" cy="16" r="3" fill="#7CFFB2"/>
-      </g>
-    </g>
-
-    <!-- HUD corners -->
-    <g stroke="#2A6FA8" stroke-width="2" fill="none" opacity="0.85">
-      <path d="M14 40 V14 H40"/>
-      <path d="M1186 40 V14 H1160"/>
-      <path d="M14 320 V346 H40"/>
-      <path d="M1186 320 V346 H1160"/>
-    </g>
-
-    <!-- border -->
-    <rect x="1" y="1" width="1198" height="358" rx="2" fill="none" stroke="#122544" stroke-width="2"/>
-  </g>
-</svg>
+    .a { animation: rise .85s cubic-bezier(.2,.8,.2,1) both }
+    .d1 { animation-delay:.1s } .d2 { animation-delay:.25s } .d3 { animation-delay:.4s }
+    .d4 { animation-delay:.55s } .d5 { animation-delay:.7s } .d6 { animation-delay:.9s }
+    .orb1 { animation: drift 14s ease-in-out infinite alternate }
+    .orb2 { animation: drift2 19s ease-in-out infinite alternate }
+    .flow { stroke-dasharray: 18 8; animation: flow 2.6s linear infinite }
+    .c1 { animation: t1 15s steps(30,end) infinite } .c2 { animation: t2 15s steps(64,end) infinite }
+    .swap { animation: swap 15s linear infinite } .swapout { animation: swapout 15s linear infinite }
+    .k1 { animation: c1 15s linear infinite } .k2 { animation: c2 15s linear infinite }
+    .caret { animation: caret 1s steps(1,end) infinite }
+    .ping { transform-origin: center; transform-box: fill-box; animation: ping 2.2s cubic-bezier(.2,.6,.4,1) infinite }
+    .n0 { animation: sheen 10s ease-in-out infinite }
+    .under { stroke-dasharray: 560; stroke-dashoffset: 560; animation: draw 1.4s cubic-bezier(.2,.8,.2,1) .6s forwards }
+    .p { animation: pulse 2.6s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important }
+      rect.c1, rect.c2 { width: 900px } .swap { opacity: 0 } .swapout { opacity: 1 } .k1, .k2 { opacity: 0 }
+      .under { stroke-dashoffset: 0 }
+    }
+    </style>
+<g clip-path="url(#frame)">
+<rect width="1280" height="400" fill="url(#sky)"/>
+<rect width="1280" height="400" fill="url(#dots)" opacity="0.5"/>
+<g class="orb1"><ellipse cx="1000" cy="60" rx="460" ry="300" fill="url(#gA)"/></g>
+<g class="orb2"><ellipse cx="160" cy="420" rx="400" ry="280" fill="url(#gB)"/></g>
+<ellipse cx="600" cy="230" rx="320" ry="200" fill="url(#gC)" opacity="0.6"/>
+<g fill="none" stroke="#E9B872" stroke-width="1">
+<line x1="580" y1="300" x2="-1340" y2="440" opacity="0.22"/>
+<line x1="590" y1="300" x2="-1170" y2="440" opacity="0.22"/>
+<line x1="600" y1="300" x2="-1000" y2="440" opacity="0.22"/>
+<line x1="610" y1="300" x2="-830" y2="440" opacity="0.22"/>
+<line x1="620" y1="300" x2="-660" y2="440" opacity="0.22"/>
+<line x1="630" y1="300" x2="-490" y2="440" opacity="0.22"/>
+<line x1="640" y1="300" x2="-320" y2="440" opacity="0.22"/>
+<line x1="650" y1="300" x2="-150" y2="440" opacity="0.22"/>
+<line x1="660" y1="300" x2="20" y2="440" opacity="0.22"/>
+<line x1="670" y1="300" x2="190" y2="440" opacity="0.22"/>
+<line x1="680" y1="300" x2="360" y2="440" opacity="0.22"/>
+<line x1="690" y1="300" x2="530" y2="440" opacity="0.22"/>
+<line x1="700" y1="300" x2="700" y2="440" opacity="0.22"/>
+<line x1="710" y1="300" x2="870" y2="440" opacity="0.22"/>
+<line x1="720" y1="300" x2="1040" y2="440" opacity="0.22"/>
+<line x1="730" y1="300" x2="1210" y2="440" opacity="0.22"/>
+<line x1="740" y1="300" x2="1380" y2="440" opacity="0.22"/>
+<line x1="750" y1="300" x2="1550" y2="440" opacity="0.22"/>
+<line x1="760" y1="300" x2="1720" y2="440" opacity="0.22"/>
+<line x1="770" y1="300" x2="1890" y2="440" opacity="0.22"/>
+<line x1="780" y1="300" x2="2060" y2="440" opacity="0.22"/>
+<line x1="790" y1="300" x2="2230" y2="440" opacity="0.22"/>
+<line x1="800" y1="300" x2="2400" y2="440" opacity="0.22"/>
+<line x1="810" y1="300" x2="2570" y2="440" opacity="0.22"/>
+<line x1="820" y1="300" x2="2740" y2="440" opacity="0.22"/>
+<line x1="830" y1="300" x2="2910" y2="440" opacity="0.22"/>
+<line x1="840" y1="300" x2="3080" y2="440" opacity="0.22"/>
+<line x1="850" y1="300" x2="3250" y2="440" opacity="0.22"/>
+<line x1="0" y1="301.6" x2="1280" y2="301.6" opacity="0.15"/>
+<line x1="0" y1="307.1" x2="1280" y2="307.1" opacity="0.19"/>
+<line x1="0" y1="316.6" x2="1280" y2="316.6" opacity="0.23"/>
+<line x1="0" y1="330.3" x2="1280" y2="330.3" opacity="0.26"/>
+<line x1="0" y1="348.4" x2="1280" y2="348.4" opacity="0.30"/>
+<line x1="0" y1="371.1" x2="1280" y2="371.1" opacity="0.33"/>
+<line x1="0" y1="398.2" x2="1280" y2="398.2" opacity="0.36"/>
+<line x1="0" y1="430.0" x2="1280" y2="430.0" opacity="0.40"/>
+</g>
+<g>
+<circle class="p" style="animation-delay:0.5s" cx="593" cy="117" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:0.9s" cx="436" cy="142" r="1" fill="#E9B872"/>
+<circle class="p" style="animation-delay:2.5s" cx="928" cy="61" r="1.9" fill="#F4EDE2"/>
+<circle class="p" style="animation-delay:0.3s" cx="208" cy="80" r="1" fill="#E9B872"/>
+<circle class="p" style="animation-delay:2.4s" cx="986" cy="120" r="1.2" fill="#E9B872"/>
+<circle class="p" style="animation-delay:2.3s" cx="860" cy="214" r="1.5" fill="#F4EDE2"/>
+<circle class="p" style="animation-delay:2.1s" cx="1158" cy="123" r="1.2" fill="#9FD3B6"/>
+<circle class="p" style="animation-delay:0.1s" cx="903" cy="15" r="1.9" fill="#F4EDE2"/>
+<circle class="p" style="animation-delay:1.1s" cx="1076" cy="52" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:2.3s" cx="1225" cy="15" r="1.2" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:1.4s" cx="426" cy="260" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:1.1s" cx="641" cy="172" r="1.9" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:0.4s" cx="252" cy="225" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:1.9s" cx="78" cy="167" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:0.4s" cx="163" cy="209" r="1" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:2.3s" cx="937" cy="247" r="1" fill="#E9B872"/>
+<circle class="p" style="animation-delay:0.5s" cx="1099" cy="175" r="1.2" fill="#F4EDE2"/>
+<circle class="p" style="animation-delay:1.0s" cx="1252" cy="173" r="1.5" fill="#E9B872"/>
+<circle class="p" style="animation-delay:1.2s" cx="11" cy="45" r="1.5" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:0.3s" cx="1037" cy="99" r="1" fill="#9FD3B6"/>
+<circle class="p" style="animation-delay:1.3s" cx="42" cy="229" r="1.2" fill="#F4EDE2"/>
+<circle class="p" style="animation-delay:0.2s" cx="723" cy="32" r="1.9" fill="#F6D7A4"/>
+<circle class="p" style="animation-delay:0.4s" cx="652" cy="278" r="1.5" fill="#9FD3B6"/>
+<circle class="p" style="animation-delay:0.1s" cx="226" cy="247" r="1.2" fill="#9FD3B6"/>
+<circle class="p" style="animation-delay:1.6s" cx="341" cy="59" r="1" fill="#E9B872"/>
+<circle class="p" style="animation-delay:0.8s" cx="72" cy="138" r="1" fill="#F4EDE2"/>
+</g>
+<defs>
+<linearGradient id="l1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F6D7A4" stop-opacity="0"/><stop offset="0.35%" stop-color="#E9B872"/><stop offset="0.62%" stop-color="#E08A5A"/><stop offset="1%" stop-color="#E9B872" stop-opacity="0"/></linearGradient>
+<linearGradient id="l2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#9FD3B6" stop-opacity="0"/><stop offset="0.5%" stop-color="#9FD3B6"/><stop offset="1%" stop-color="#9FD3B6" stop-opacity="0"/></linearGradient>
+<linearGradient id="l3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F6D7A4" stop-opacity="0"/><stop offset="0.5%" stop-color="#F6D7A4"/><stop offset="1%" stop-color="#F6D7A4" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<g fill="none" stroke-linecap="round" opacity="0.9">
+<path d="M-80 236 C 200 120, 420 330, 640 250 S 980 120, 1380 236" stroke="rgba(255,236,210,.30)" stroke-width="1.2"/>
+<path class="flow" d="M-80 236 C 200 120, 420 330, 640 250 S 980 120, 1380 236" stroke="url(#l1)" stroke-width="2.4"/>
+<path d="M-60 110 C 260 30, 520 170, 760 130 S 1120 40, 1360 100" stroke="rgba(255,236,210,.14)" stroke-width="1"/>
+<path class="flow" style="animation-duration:3.6s;animation-direction:reverse" d="M-60 110 C 260 30, 520 170, 760 130 S 1120 40, 1360 100" stroke="url(#l2)" stroke-width="1.5" opacity="0.8"/>
+<path d="M-60 330 C 280 260, 560 380, 860 300 S 1200 230, 1360 300" stroke="rgba(255,236,210,.14)" stroke-width="1"/>
+<path class="flow" style="animation-duration:4.6s" d="M-60 330 C 280 260, 560 380, 860 300 S 1200 230, 1360 300" stroke="url(#l3)" stroke-width="1.2" opacity="0.6"/>
+</g>
+<g filter="url(#glow)"><circle r="3.2" fill="#F6D7A4"><animateMotion dur="14s" begin="0s" repeatCount="indefinite" path="M-80 236 C 200 120, 420 330, 640 250 S 980 120, 1380 236"/></circle></g>
+<g filter="url(#glow)"><circle r="3.2" fill="#9FD3B6"><animateMotion dur="19s" begin="-6s" repeatCount="indefinite" path="M-60 110 C 260 30, 520 170, 760 130 S 1120 40, 1360 100"/></circle></g>
+<g filter="url(#glow)"><circle r="3.2" fill="#E9B872"><animateMotion dur="23s" begin="-11s" repeatCount="indefinite" path="M-60 330 C 280 260, 560 380, 860 300 S 1200 230, 1360 300"/></circle></g>
+<g class="a d1">
+<rect x="72" y="58" width="186" height="30" rx="15" fill="#E9B872" fill-opacity="0.10" stroke="#E9B872" stroke-opacity="0.35"/>
+<circle cx="89" cy="73" r="6" fill="none" stroke="#E9B872" class="ping" stroke-width="1.5"/>
+<circle cx="89" cy="73" r="3.5" fill="#E9B872"/>
+<text class="mono" x="103" y="78" fill="#E9B872" font-size="12" letter-spacing="2.4" font-weight="700">OPEN TO WORK</text>
+</g>
+<g class="a d2" fill="#F4EDE2"><path d="M80.28 170V103.12H89.66V170ZM84.88 141.85V132.92H117.31V141.85ZM84.88 112.04V103.12H122.37V112.04ZM131.43 112.5V103.12H140.81V112.5ZM131.43 170V122.25H140.81V170ZM154.47 170V122.25H163.86V170ZM180.74 133.57Q179.5 132.05 177.61 131.27Q175.73 130.49 173.24 130.49Q168.78 130.49 166.32 132.95Q163.86 135.41 163.86 139.78L162.89 130.58Q165.05 126.35 168.57 123.95Q172.09 121.56 176.32 121.56Q179.59 121.56 182.24 122.5Q184.88 123.45 186.86 125.29ZM251.12 170V141.07Q251.12 136.01 248.52 133.25Q245.92 130.49 241.14 130.49Q236.77 130.49 234.37 133.15Q231.98 135.82 231.98 140.7L230.1 131.5Q232.4 126.71 236.08 124.14Q239.76 121.56 244.22 121.56Q251.99 121.56 256.25 126.65Q260.5 131.73 260.5 141.02V170ZM194.08 170V122.25H203.46V170ZM222.6 170V141.07Q222.6 136.01 220.11 133.25Q217.63 130.49 213.08 130.49Q208.48 130.49 205.97 132.92Q203.46 135.36 203.46 139.78L202.5 130.58Q204.7 126.25 208.27 123.91Q211.83 121.56 216.16 121.56Q223.7 121.56 227.84 126.65Q231.98 131.73 231.98 141.02V170ZM284.74 170 270.02 122.25H279.82L288.28 156.34L300.2 122.25H306.73L318.64 156.34L327.11 122.25H336.91L322.19 170H315.1L303.46 137.02L291.83 170ZM373.38 170V139.73Q373.38 135.04 370.88 132.44Q368.37 129.84 363.77 129.84Q360.96 129.84 358.23 130.69Q355.49 131.54 353.33 133.15L346.47 128.46Q349.19 125.2 353.62 123.38Q358.06 121.56 363.49 121.56Q372.46 121.56 377.38 126.21Q382.31 130.85 382.31 139.32V170ZM361.7 170.69Q352.91 170.69 348.52 167.06Q344.13 163.42 344.13 155.92Q344.13 148.79 348.15 145.28Q352.18 141.76 360.23 141.76H373.8L374.44 149.3H360.27Q356.64 149.3 354.8 150.93Q352.96 152.57 352.96 155.92Q352.96 159.56 355.4 161.31Q357.83 163.05 362.71 163.05Q368.05 163.05 370.71 161.9Q373.38 160.75 373.38 158.32L374.35 165.03Q373.11 166.96 371.27 168.21Q369.43 169.45 367.06 170.07Q364.69 170.69 361.7 170.69ZM395.97 170V122.25H405.35V170ZM422.23 133.57Q420.99 132.05 419.1 131.27Q417.22 130.49 414.73 130.49Q410.27 130.49 407.81 132.95Q405.35 135.41 405.35 139.78L404.38 130.58Q406.55 126.35 410.07 123.95Q413.58 121.56 417.82 121.56Q421.08 121.56 423.73 122.5Q426.37 123.45 428.35 125.29ZM455.12 170.69Q445.14 170.69 439.66 165.12Q434.19 159.56 434.19 149.3V143.92Q434.19 133.25 439.46 127.4Q444.72 121.56 454.29 121.56Q463.31 121.56 468.25 128.19Q473.2 134.81 473.2 146.77V149.9H441V142.35H464.27Q463.86 136.56 461.26 133.29Q458.66 130.03 454.29 130.03Q449 130.03 446.06 133.52Q443.11 137.02 443.11 143.41V149.48Q443.11 155.42 446.27 158.59Q449.42 161.77 455.12 161.77Q457.97 161.77 460.78 160.62Q463.58 159.47 465.79 157.4L471.96 163.56Q468.41 166.96 464 168.83Q459.58 170.69 455.12 170.69ZM522.6 170.23Q516.71 170.23 514.07 166.96Q511.42 163.7 511.42 157.58V108.36H520.8V157.67Q520.8 159.37 521.49 160.34Q522.18 161.31 523.52 161.31H528.03V170.23ZM506.5 130.72V122.25H528.03V130.72ZM540.31 170V103.12H549.69V170ZM569.29 170V141.07Q569.29 136.01 566.69 133.25Q564.09 130.49 559.3 130.49Q554.7 130.49 552.2 132.88Q549.69 135.27 549.69 139.64L548.72 130.44Q550.93 126.21 554.5 123.88Q558.06 121.56 562.39 121.56Q570.16 121.56 574.42 126.65Q578.67 131.73 578.67 141.02V170ZM619.29 170V139.73Q619.29 135.04 616.78 132.44Q614.27 129.84 609.67 129.84Q606.87 129.84 604.13 130.69Q601.39 131.54 599.23 133.15L592.38 128.46Q595.09 125.2 599.53 123.38Q603.97 121.56 609.4 121.56Q618.37 121.56 623.29 126.21Q628.21 130.85 628.21 139.32V170ZM607.6 170.69Q598.82 170.69 594.42 167.06Q590.03 163.42 590.03 155.92Q590.03 148.79 594.06 145.28Q598.08 141.76 606.13 141.76H619.7L620.34 149.3H606.18Q602.54 149.3 600.7 150.93Q598.86 152.57 598.86 155.92Q598.86 159.56 601.3 161.31Q603.74 163.05 608.61 163.05Q613.95 163.05 616.62 161.9Q619.29 160.75 619.29 158.32L620.25 165.03Q619.01 166.96 617.17 168.21Q615.33 169.45 612.96 170.07Q610.59 170.69 607.6 170.69ZM654.29 170.23Q648.4 170.23 645.76 166.96Q643.11 163.7 643.11 157.58V108.36H652.5V157.67Q652.5 159.37 653.19 160.34Q653.88 161.31 655.21 161.31H659.72V170.23ZM638.19 130.72V122.25H659.72V130.72Z"/></g>
+<g class="a d3"><path d="M96.24 228.69Q89.89 228.69 84.72 226.83Q79.54 224.96 75.45 221.24L81.02 214.38Q84.93 217.33 88.72 218.8Q92.52 220.27 96.24 220.27Q101.81 220.27 104.59 218.55Q107.37 216.82 107.37 213.37Q107.37 210.7 105.51 209.6Q103.65 208.5 100.63 208.15Q97.62 207.81 94.17 207.58Q91.27 207.35 88.42 206.86Q85.57 206.38 83.22 205.12Q80.88 203.85 79.47 201.37Q78.07 198.88 78.07 194.7Q78.07 187.11 82.72 183.33Q87.36 179.56 96.56 179.56Q102.18 179.56 107.01 181.08Q111.84 182.6 116.07 185.73L110.41 192.58Q106.82 190.28 103.35 189.13Q99.88 187.98 96.56 187.98Q91.78 187.98 89.39 189.61Q87 191.25 87 194.51Q87 196.67 88.65 197.62Q90.31 198.56 93.02 198.84Q95.74 199.11 98.86 199.34Q101.85 199.53 104.91 200.01Q107.97 200.49 110.55 201.87Q113.12 203.25 114.69 205.97Q116.25 208.68 116.25 213.37Q116.25 221.05 111.26 224.87Q106.27 228.69 96.24 228.69ZM156.41 228V180.25H165.75V228ZM137 180.25V209.28Q137 214.29 139.55 217.03Q142.1 219.77 146.75 219.77Q151.39 219.77 153.9 217.31Q156.41 214.84 156.41 210.38L157.05 220.36Q155.76 223.58 152.54 226.14Q149.32 228.69 144.13 228.69Q136.21 228.69 131.91 223.61Q127.61 218.52 127.61 209.28V180.25ZM179.41 228V180.25H188.79V228ZM205.67 191.57Q204.43 190.05 202.54 189.27Q200.66 188.49 198.17 188.49Q193.71 188.49 191.25 190.95Q188.79 193.41 188.79 197.78L187.82 188.58Q189.99 184.35 193.5 181.95Q197.02 179.56 201.26 179.56Q204.52 179.56 207.17 180.5Q209.81 181.45 211.79 183.29ZM235.43 214.34 247.12 180.25H256.91L238.97 228H231.89L213.95 180.25H223.75ZM265.51 170.5V161.12H274.9V170.5ZM265.51 228V180.25H274.9V228ZM304.98 214.34 316.66 180.25H326.46L308.52 228H301.44L283.5 180.25H293.3ZM354.61 228.69Q344.63 228.69 339.16 223.12Q333.68 217.56 333.68 207.3V201.92Q333.68 191.25 338.95 185.4Q344.22 179.56 353.78 179.56Q362.8 179.56 367.75 186.19Q372.69 192.81 372.69 204.77V207.9H340.49V200.35H363.77Q363.35 194.56 360.75 191.29Q358.15 188.03 353.78 188.03Q348.49 188.03 345.55 191.52Q342.61 195.02 342.61 201.41V207.48Q342.61 213.42 345.76 216.59Q348.91 219.77 354.61 219.77Q357.46 219.77 360.27 218.62Q363.08 217.47 365.28 215.4L371.45 221.56Q367.91 224.96 363.49 226.83Q359.07 228.69 354.61 228.69ZM401.85 228.69Q395.5 228.69 390.33 226.83Q385.15 224.96 381.06 221.24L386.63 214.38Q390.54 217.33 394.33 218.8Q398.13 220.27 401.85 220.27Q407.42 220.27 410.2 218.55Q412.98 216.82 412.98 213.37Q412.98 210.7 411.12 209.6Q409.26 208.5 406.25 208.15Q403.23 207.81 399.78 207.58Q396.88 207.35 394.03 206.86Q391.18 206.38 388.83 205.12Q386.49 203.85 385.08 201.37Q383.68 198.88 383.68 194.7Q383.68 187.11 388.33 183.33Q392.97 179.56 402.17 179.56Q407.79 179.56 412.62 181.08Q417.45 182.6 421.68 185.73L416.02 192.58Q412.43 190.28 408.96 189.13Q405.49 187.98 402.17 187.98Q397.39 187.98 395 189.61Q392.61 191.25 392.61 194.51Q392.61 196.67 394.26 197.62Q395.92 198.56 398.63 198.84Q401.35 199.11 404.47 199.34Q407.46 199.53 410.52 200.01Q413.58 200.49 416.16 201.87Q418.73 203.25 420.3 205.97Q421.86 208.68 421.86 213.37Q421.86 221.05 416.87 224.87Q411.88 228.69 401.85 228.69ZM470.34 228.23Q464.45 228.23 461.81 224.96Q459.16 221.7 459.16 215.58V166.36H468.55V215.67Q468.55 217.37 469.24 218.34Q469.93 219.31 471.26 219.31H475.77V228.23ZM454.24 188.72V180.25H475.77V188.72ZM488.05 228V161.12H497.43V228ZM517.03 228V199.07Q517.03 194.01 514.43 191.25Q511.83 188.49 507.05 188.49Q502.45 188.49 499.94 190.88Q497.43 193.27 497.43 197.64L496.47 188.44Q498.68 184.21 502.24 181.88Q505.81 179.56 510.13 179.56Q517.9 179.56 522.16 184.65Q526.41 189.73 526.41 199.02V228ZM559.62 228.69Q549.64 228.69 544.17 223.12Q538.69 217.56 538.69 207.3V201.92Q538.69 191.25 543.96 185.4Q549.23 179.56 558.8 179.56Q567.81 179.56 572.76 186.19Q577.7 192.81 577.7 204.77V207.9H545.5V200.35H568.78Q568.36 194.56 565.76 191.29Q563.17 188.03 558.8 188.03Q553.51 188.03 550.56 191.52Q547.62 195.02 547.62 201.41V207.48Q547.62 213.42 550.77 216.59Q553.92 219.77 559.62 219.77Q562.48 219.77 565.28 218.62Q568.09 217.47 570.3 215.4L576.46 221.56Q572.92 224.96 568.5 226.83Q564.09 228.69 559.62 228.69ZM616.06 228V173.77Q616.06 167.46 618.96 164.29Q621.86 161.12 627.98 161.12H634.88V170.04H628.16Q626.73 170.04 626.09 171.12Q625.45 172.2 625.45 173.67V228ZM611 188.26V180.25H634.88V188.26ZM643.94 170.5V161.12H653.32V170.5ZM643.94 228V180.25H653.32V228ZM686.53 228.69Q676.55 228.69 671.07 223.12Q665.6 217.56 665.6 207.3V201.92Q665.6 191.25 670.87 185.4Q676.13 179.56 685.7 179.56Q694.72 179.56 699.66 186.19Q704.61 192.81 704.61 204.77V207.9H672.41V200.35H695.68Q695.27 194.56 692.67 191.29Q690.07 188.03 685.7 188.03Q680.41 188.03 677.47 191.52Q674.52 195.02 674.52 201.41V207.48Q674.52 213.42 677.67 216.59Q680.83 219.77 686.53 219.77Q689.38 219.77 692.19 218.62Q694.99 217.47 697.2 215.4L703.37 221.56Q699.82 224.96 695.41 226.83Q690.99 228.69 686.53 228.69ZM726.27 161.12V215.67Q726.27 217.37 727.03 218.34Q727.79 219.31 729.17 219.31H733.59V228.23H728.07Q722.78 228.23 719.83 224.92Q716.89 221.61 716.89 215.58V161.12ZM770.71 228V161.12H780.09V228ZM758.7 228.83Q750.79 228.83 746.49 223.75Q742.19 218.66 742.19 209.42V198.88Q742.19 189.59 746.39 184.51Q750.6 179.42 758.24 179.42Q762.47 179.42 765.99 181.63Q769.51 183.84 771.67 187.84L770.71 197.59Q770.71 194.56 769.6 192.4Q768.5 190.23 766.4 189.11Q764.31 187.98 761.32 187.98Q756.68 187.98 754.12 190.88Q751.57 193.78 751.57 199.02V209.42Q751.57 214.61 754.12 217.44Q756.68 220.27 761.32 220.27Q764.31 220.27 766.4 219.1Q768.5 217.93 769.6 215.72Q770.71 213.51 770.71 210.43L771.35 220.5Q770.06 223.72 766.91 226.28Q763.76 228.83 758.7 228.83ZM792.14 228V218.16H801.98V228Z" fill="url(#nameGrad)"/></g>
+<line x1="72" y1="246" x2="502" y2="228" stroke="rgba(255,236,210,.30)" stroke-width="1.6"/>
+<line class="under" x1="72" y1="246" x2="502" y2="228" stroke="url(#nameGrad)" stroke-width="2.6" stroke-linecap="round"/>
+<clipPath id="c1"><rect class="c1" x="72" y="258" width="0" height="26"/></clipPath>
+<clipPath id="c2"><rect class="c2" x="72" y="286" width="0" height="24"/></clipPath>
+<g class="a d4">
+<text class="sans" x="72" y="276" fill="rgba(244,237,226,.72)" font-size="19" clip-path="url(#c1)">Embedded systems engineer</text>
+<text class="sans swapout" x="72" y="304" fill="rgba(244,237,226,.50)" font-size="16" clip-path="url(#c2)">Industrial IoT  ·  protocol bridges  ·  field telemetry</text>
+<text class="sans swap" x="72" y="304" fill="#E9B872" font-size="16" font-weight="600">Tools that keep AI agents honest about hardware.</text>
+<rect class="k1 caret" x="74" y="260" width="2.5" height="20" fill="#E9B872"/>
+<rect class="k2 caret" x="74" y="289" width="2.5" height="18" fill="#E9B872"/>
+</g>
+<g class="a d6"><g><rect x="72" y="330" width="58.9" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="84.0" y="346.3" fill="#E9B872" font-size="12" letter-spacing="0.6">ESP32</text></g></g>
+<g class="a d6"><g><rect x="137.9" y="330" width="58.9" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="149.9" y="346.3" fill="#E9B872" font-size="12" letter-spacing="0.6">STM32</text></g></g>
+<g class="a d6"><g><rect x="203.8" y="330" width="73.1" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="215.8" y="346.3" fill="#E08A5A" font-size="12" letter-spacing="0.6">C / C++</text></g></g>
+<g class="a d6"><g><rect x="283.9" y="330" width="129.9" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="295.9" y="346.3" fill="#E08A5A" font-size="12" letter-spacing="0.6">Modbus · RS-485</text></g></g>
+<g class="a d6"><g><rect x="420.79999999999995" y="330" width="51.8" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="432.8" y="346.3" fill="#9FD3B6" font-size="12" letter-spacing="0.6">LoRa</text></g></g>
+<g class="a d6"><g><rect x="479.59999999999997" y="330" width="51.8" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="491.6" y="346.3" fill="#9FD3B6" font-size="12" letter-spacing="0.6">MQTT</text></g></g>
+<g class="a d6"><g><rect x="538.4" y="330" width="73.1" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="550.4" y="346.3" fill="#D3B2EA" font-size="12" letter-spacing="0.6">SNMP v2</text></g></g>
+<g class="a d6"><g><rect x="618.5" y="330" width="87.3" height="24" rx="12.0" fill="rgba(255,255,255,0.04)" stroke="rgba(255,236,210,.30)"/><text class="mono" x="630.5" y="346.3" fill="#F0A988" font-size="12" letter-spacing="0.6">IEC 60870</text></g></g>
+<g class="a d4">
+<rect x="908" y="62" width="318" height="296" rx="22" fill="#000" opacity="0.35" filter="url(#blur18)"/><rect x="908" y="52" width="318" height="296" rx="22" fill="#34271F" fill-opacity="0.82"/><rect x="908" y="52" width="318" height="296" rx="22" fill="url(#glassHi)"/><rect x="908.5" y="52.5" width="317" height="295" rx="21.5" fill="none" stroke="rgba(255,236,210,.30)" stroke-width="1"/><path d="M928 53.2 H1206" stroke="url(#rimTop)" stroke-width="1.4" stroke-linecap="round"/><path d="M909.2 72 V328" stroke="url(#rimSide)" stroke-width="1.2" stroke-linecap="round"/>
+<text class="mono" x="928" y="82" fill="rgba(244,237,226,.50)" font-size="11.5" letter-spacing="2.6">LIVE · GITHUB</text>
+<circle cx="1204" cy="77" r="4" fill="#9FD3B6"/>
+<circle class="ping" cx="1204" cy="77" r="4" fill="none" stroke="#9FD3B6" stroke-width="1.5"/>
+<rect x="928" y="96" width="3" height="17" rx="1.5" fill="#E9B872"/>
+<text class="mono" x="940" y="109" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">PROJECTS</text>
+<text class="mono" x="1206" y="110" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">76</text>
+<line x1="928" y1="131" x2="1206" y2="131" stroke="rgba(255,236,210,.14)"/>
+<rect x="928" y="133" width="3" height="17" rx="1.5" fill="#E08A5A"/>
+<text class="mono" x="940" y="146" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">STARS EARNED</text>
+<text class="mono" x="1206" y="147" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">241</text>
+<line x1="928" y1="168" x2="1206" y2="168" stroke="rgba(255,236,210,.14)"/>
+<rect x="928" y="170" width="3" height="17" rx="1.5" fill="#9FD3B6"/>
+<text class="mono" x="940" y="183" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">FOLLOWERS</text>
+<text class="mono" x="1206" y="184" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">21</text>
+<line x1="928" y1="205" x2="1206" y2="205" stroke="rgba(255,236,210,.14)"/>
+<rect x="928" y="207" width="3" height="17" rx="1.5" fill="#D3B2EA"/>
+<text class="mono" x="940" y="220" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">CONTRIBUTIONS / YR</text>
+<text class="mono" x="1206" y="221" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">791</text>
+<line x1="928" y1="242" x2="1206" y2="242" stroke="rgba(255,236,210,.14)"/>
+<rect x="928" y="244" width="3" height="17" rx="1.5" fill="#F0A988"/>
+<text class="mono" x="940" y="257" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">ON GITHUB SINCE</text>
+<text class="mono" x="1206" y="258" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">2018</text>
+<line x1="928" y1="264" x2="1206" y2="264" stroke="rgba(255,236,210,.14)"/>
+<text class="mono" x="928" y="280" fill="rgba(244,237,226,.50)" font-size="10.5" letter-spacing="2.2">ACTIVITY · LAST 40 WEEKS</text>
+<polygon points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,322.0 977.9,322.0 985.0,322.0 992.2,321.7 999.3,321.6 1006.4,322.0 1013.5,322.0 1020.7,321.5 1027.8,321.6 1034.9,322.0 1042.1,322.0 1049.2,321.8 1056.3,322.0 1063.4,321.9 1070.6,322.0 1077.7,322.0 1084.8,322.0 1091.9,322.0 1099.1,321.9 1106.2,322.0 1113.3,322.0 1120.5,321.9 1127.6,322.0 1134.7,321.6 1141.8,322.0 1149.0,322.0 1156.1,322.0 1163.2,322.0 1170.4,319.6 1177.5,278.0 1184.6,314.8 1191.7,321.9 1198.9,319.7 1206.0,319.5 1206.0,322.0 928.0,322.0" fill="#E9B872" opacity="0.14"/>
+<polyline points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,322.0 977.9,322.0 985.0,322.0 992.2,321.7 999.3,321.6 1006.4,322.0 1013.5,322.0 1020.7,321.5 1027.8,321.6 1034.9,322.0 1042.1,322.0 1049.2,321.8 1056.3,322.0 1063.4,321.9 1070.6,322.0 1077.7,322.0 1084.8,322.0 1091.9,322.0 1099.1,321.9 1106.2,322.0 1113.3,322.0 1120.5,321.9 1127.6,322.0 1134.7,321.6 1141.8,322.0 1149.0,322.0 1156.1,322.0 1163.2,322.0 1170.4,319.6 1177.5,278.0 1184.6,314.8 1191.7,321.9 1198.9,319.7 1206.0,319.5" fill="none" stroke="url(#spark)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1206.0" cy="319.5" r="3.2" fill="#E9B872"><animate attributeName="r" values="3.2;4.8;3.2" dur="2s" repeatCount="indefinite"/></circle>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="21.5" fill="none" stroke="rgba(255,236,210,.30)" stroke-width="1.5"/>
+</g></svg>

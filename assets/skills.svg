@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 456" width="1280" height="456" role="img" aria-label="Capabilities by repository count, and the technology stack.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1A1310"/><stop offset="100%" stop-color="#0B0908"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#E9B872" stop-opacity="0.22"/><stop offset="100%" stop-color="#E9B872" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+<linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="rgba(255,255,255,.07)"/><stop offset="40%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="rgba(255,236,210,.30)" opacity="0.45"/></pattern>
+<clipPath id="c"><rect width="1280" height="456" rx="22"/></clipPath>
+<linearGradient id="b0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E9B872"/><stop offset="100%" stop-color="#E9B872" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="b1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#E08A5A"/><stop offset="100%" stop-color="#E08A5A" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="b2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#9FD3B6"/><stop offset="100%" stop-color="#9FD3B6" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="b3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#D3B2EA"/><stop offset="100%" stop-color="#D3B2EA" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="b4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A9C0DC"/><stop offset="100%" stop-color="#A9C0DC" stop-opacity="0.2"/></linearGradient>
+</defs>
+<style>.mono{font-family:Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace}.sans{font-family:'Segoe UI', Roboto, 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}.disp{font-family:Bahnschrift, 'Segoe UI', 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}
+@keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+@keyframes rise { from { opacity:0; transform: translateY(10px) } to { opacity:1; transform:none } }
+@keyframes dash { to { stroke-dashoffset: -32 } }
+@keyframes glow { 0%,100% { opacity:.5 } 50% { opacity:1 } }
+.bar { transform-origin: 0 0; animation: grow 1.3s cubic-bezier(.2,.8,.2,1) both }
+.a { animation: rise .7s cubic-bezier(.2,.8,.2,1) both }
+.wire { stroke-dasharray:6 10; animation: dash 1.8s linear infinite }
+.glow { animation: glow 2.6s ease-in-out infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .bar { transform: none } }
+</style>
+<g clip-path="url(#c)">
+<rect width="1280" height="456" fill="url(#bg)"/>
+<rect width="1280" height="456" fill="url(#p)"/>
+<ellipse cx="120" cy="40" rx="420" ry="130" fill="url(#gl)"/>
+<g class="a"><text class="mono" x="22" y="36" fill="#E9B872" font-size="11.5" letter-spacing="3">CAPABILITY MAP</text><text class="mono" x="22" y="66" fill="#F4EDE2" font-size="22" font-weight="700">What the 76 public repositories are about</text><text class="mono" x="1258" y="36" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11" letter-spacing="2">COUNTED FROM GITHUB · 2026-12-07</text></g>
+<g class="a" style="animation-delay:0.10s">
+<rect x="22" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
+<rect x="22" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
+<rect x="22" y="92" width="236" height="236" rx="18" fill="url(#glassHi)"/>
+<rect x="22.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="rgba(255,236,210,.30)"/>
+<path d="M40 93.2 H240" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round"/>
+<text class="mono" x="38" y="124" fill="#E9B872" font-size="12" letter-spacing="2" font-weight="700">FIRMWARE</text>
+<text class="mono" x="38" y="170" fill="#F4EDE2" font-size="42" font-weight="700">36</text>
+<text class="mono" x="93.0" y="170" fill="rgba(244,237,226,.50)" font-size="12">repos</text>
+<text class="mono" x="242" y="170" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11">latest 2026</text>
+<rect x="38" y="184" width="204" height="7" rx="3.5" fill="rgba(255,255,255,.07)"/>
+<g transform="translate(38,184)"><rect class="bar" style="animation-delay:0.50s" width="204.0" height="7" rx="3.5" fill="url(#b0)"/></g>
+<text class="sans" x="38" y="216" fill="rgba(244,237,226,.72)" font-size="11.5">Bare-metal C/C++ on ESP32 and</text>
+<text class="sans" x="38" y="232" fill="rgba(244,237,226,.72)" font-size="11.5">STM32: OTA, watchdogs, on-device web</text>
+<text class="sans" x="38" y="248" fill="rgba(244,237,226,.72)" font-size="11.5">servers.</text>
+<line x1="38" y1="271" x2="242" y2="271" stroke="rgba(255,236,210,.13)"/>
+<text class="mono" x="38" y="284" fill="rgba(244,237,226,.50)" font-size="10.5">· esp32-agent-skills</text>
+<text class="mono" x="38" y="298" fill="rgba(244,237,226,.50)" font-size="10.5">· heathguard</text>
+<text class="mono" x="38" y="312" fill="rgba(244,237,226,.50)" font-size="10.5">· LoRa-ESP32-Communication</text>
+</g>
+<g class="a" style="animation-delay:0.18s">
+<rect x="269" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
+<rect x="269" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
+<rect x="269" y="92" width="236" height="236" rx="18" fill="url(#glassHi)"/>
+<rect x="269.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="rgba(255,236,210,.30)"/>
+<path d="M287 93.2 H487" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round"/>
+<text class="mono" x="285" y="124" fill="#E08A5A" font-size="12" letter-spacing="2" font-weight="700">INDUSTRIAL BUS</text>
+<text class="mono" x="285" y="170" fill="#F4EDE2" font-size="42" font-weight="700">7</text>
+<text class="mono" x="317.0" y="170" fill="rgba(244,237,226,.50)" font-size="12">repos</text>
+<text class="mono" x="489" y="170" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11">latest 2025</text>
+<rect x="285" y="184" width="204" height="7" rx="3.5" fill="rgba(255,255,255,.07)"/>
+<g transform="translate(285,184)"><rect class="bar" style="animation-delay:0.60s" width="39.7" height="7" rx="3.5" fill="url(#b1)"/></g>
+<text class="sans" x="285" y="216" fill="rgba(244,237,226,.72)" font-size="11.5">RS-485 drives, SNMP agents,</text>
+<text class="sans" x="285" y="232" fill="rgba(244,237,226,.72)" font-size="11.5">NMEA/GPS processing and IEC 60870</text>
+<text class="sans" x="285" y="248" fill="rgba(244,237,226,.72)" font-size="11.5">telecontrol.</text>
+<line x1="285" y1="271" x2="489" y2="271" stroke="rgba(255,236,210,.13)"/>
+<text class="mono" x="285" y="284" fill="rgba(244,237,226,.50)" font-size="10.5">· ESP32-NMEA-Generator-Decoder-…</text>
+<text class="mono" x="285" y="298" fill="rgba(244,237,226,.50)" font-size="10.5">· ESP32-NMEA-Generator-Decoder-…</text>
+<text class="mono" x="285" y="312" fill="rgba(244,237,226,.50)" font-size="10.5">· NMEA-GPGGA-Data-Processor</text>
+</g>
+<g class="a" style="animation-delay:0.26s">
+<rect x="516" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
+<rect x="516" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
+<rect x="516" y="92" width="236" height="236" rx="18" fill="url(#glassHi)"/>
+<rect x="516.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="rgba(255,236,210,.30)"/>
+<path d="M534 93.2 H734" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round"/>
+<text class="mono" x="532" y="124" fill="#9FD3B6" font-size="12" letter-spacing="2" font-weight="700">RADIO &amp; SENSING</text>
+<text class="mono" x="532" y="170" fill="#F4EDE2" font-size="42" font-weight="700">24</text>
+<text class="mono" x="587.0" y="170" fill="rgba(244,237,226,.50)" font-size="12">repos</text>
+<text class="mono" x="736" y="170" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11">latest 2025</text>
+<rect x="532" y="184" width="204" height="7" rx="3.5" fill="rgba(255,255,255,.07)"/>
+<g transform="translate(532,184)"><rect class="bar" style="animation-delay:0.70s" width="136.0" height="7" rx="3.5" fill="url(#b2)"/></g>
+<text class="sans" x="532" y="216" fill="rgba(244,237,226,.72)" font-size="11.5">LoRa multi-node networks, Bluetooth</text>
+<text class="sans" x="532" y="232" fill="rgba(244,237,226,.72)" font-size="11.5">telemetry, environmental and air-quality</text>
+<text class="sans" x="532" y="248" fill="rgba(244,237,226,.72)" font-size="11.5">sensing.</text>
+<line x1="532" y1="271" x2="736" y2="271" stroke="rgba(255,236,210,.13)"/>
+<text class="mono" x="532" y="284" fill="rgba(244,237,226,.50)" font-size="10.5">· heathguard</text>
+<text class="mono" x="532" y="298" fill="rgba(244,237,226,.50)" font-size="10.5">· LoRa-ESP32-Communication</text>
+<text class="mono" x="532" y="312" fill="rgba(244,237,226,.50)" font-size="10.5">· esp32-ota-web-server</text>
+</g>
+<g class="a" style="animation-delay:0.34s">
+<rect x="763" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
+<rect x="763" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
+<rect x="763" y="92" width="236" height="236" rx="18" fill="url(#glassHi)"/>
+<rect x="763.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="rgba(255,236,210,.30)"/>
+<path d="M781 93.2 H981" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round"/>
+<text class="mono" x="779" y="124" fill="#D3B2EA" font-size="12" letter-spacing="2" font-weight="700">AI TOOLING</text>
+<text class="mono" x="779" y="170" fill="#F4EDE2" font-size="42" font-weight="700">11</text>
+<text class="mono" x="834.0" y="170" fill="rgba(244,237,226,.50)" font-size="12">repos</text>
+<text class="mono" x="983" y="170" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11">latest 2026</text>
+<rect x="779" y="184" width="204" height="7" rx="3.5" fill="rgba(255,255,255,.07)"/>
+<g transform="translate(779,184)"><rect class="bar" style="animation-delay:0.80s" width="62.3" height="7" rx="3.5" fill="url(#b3)"/></g>
+<text class="sans" x="779" y="216" fill="rgba(244,237,226,.72)" font-size="11.5">Agent skills, self-hosted LLM gateways</text>
+<text class="sans" x="779" y="232" fill="rgba(244,237,226,.72)" font-size="11.5">and harnesses that verify AI output.</text>
+<line x1="779" y1="271" x2="983" y2="271" stroke="rgba(255,236,210,.13)"/>
+<text class="mono" x="779" y="284" fill="rgba(244,237,226,.50)" font-size="10.5">· esp32-agent-skills</text>
+<text class="mono" x="779" y="298" fill="rgba(244,237,226,.50)" font-size="10.5">· Fashion-MNIST-Classification-…</text>
+<text class="mono" x="779" y="312" fill="rgba(244,237,226,.50)" font-size="10.5">· Amazon-Baby-Product-Reviews-S…</text>
+</g>
+<g class="a" style="animation-delay:0.42s">
+<rect x="1010" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
+<rect x="1010" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
+<rect x="1010" y="92" width="236" height="236" rx="18" fill="url(#glassHi)"/>
+<rect x="1010.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="rgba(255,236,210,.30)"/>
+<path d="M1028 93.2 H1228" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.3" stroke-linecap="round"/>
+<text class="mono" x="1026" y="124" fill="#A9C0DC" font-size="12" letter-spacing="2" font-weight="700">APPS &amp; DASHBOARDS</text>
+<text class="mono" x="1026" y="170" fill="#F4EDE2" font-size="42" font-weight="700">25</text>
+<text class="mono" x="1081.0" y="170" fill="rgba(244,237,226,.50)" font-size="12">repos</text>
+<text class="mono" x="1230" y="170" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11">latest 2026</text>
+<rect x="1026" y="184" width="204" height="7" rx="3.5" fill="rgba(255,255,255,.07)"/>
+<g transform="translate(1026,184)"><rect class="bar" style="animation-delay:0.90s" width="141.7" height="7" rx="3.5" fill="url(#b4)"/></g>
+<text class="sans" x="1026" y="216" fill="rgba(244,237,226,.72)" font-size="11.5">Flask and React/Next.js front-ends,</text>
+<text class="sans" x="1026" y="232" fill="rgba(244,237,226,.72)" font-size="11.5">Android apps in Kotlin and Compose.</text>
+<line x1="1026" y1="271" x2="1230" y2="271" stroke="rgba(255,236,210,.13)"/>
+<text class="mono" x="1026" y="284" fill="rgba(244,237,226,.50)" font-size="10.5">· binary-encoding-visualization</text>
+<text class="mono" x="1026" y="298" fill="rgba(244,237,226,.50)" font-size="10.5">· talking-skeleton</text>
+<text class="mono" x="1026" y="312" fill="rgba(244,237,226,.50)" font-size="10.5">· Double-Pendulum-Simulation</text>
+</g>
+<g class="a" style="animation-delay:.6s"><text class="mono" x="22" y="358" fill="#E9B872" font-size="11.5" letter-spacing="3">STACK IN USE</text><line x1="162" y1="354" x2="1258" y2="354" stroke="rgba(255,236,210,.13)"/><line class="wire" x1="162" y1="354" x2="1258" y2="354" stroke="#E9B872" stroke-width="1.4"/>
+<rect x="22" y="372" width="47.9" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="35" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="46" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">C++</text>
+<rect x="76.9" y="372" width="32.5" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="89.9" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="100.9" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">C</text>
+<rect x="116.4" y="372" width="71.0" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="129.4" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="140.4" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">Python</text>
+<rect x="194.4" y="372" width="71.0" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="207.4" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="218.4" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">Kotlin</text>
+<rect x="272.4" y="372" width="101.8" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="285.4" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="296.4" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">TypeScript</text>
+<rect x="381.2" y="372" width="101.8" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="394.2" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="405.2" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">JavaScript</text>
+<rect x="490.0" y="372" width="40.2" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="503.0" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="514.0" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">C#</text>
+<rect x="537.2" y="372" width="63.3" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="550.2" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="561.2" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">ESP32</text>
+<rect x="607.5" y="372" width="55.6" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="620.5" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="631.5" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">LoRa</text>
+<rect x="670.1" y="372" width="55.6" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="683.1" cy="385" r="2.8" fill="#E9B872"/><text class="mono" x="694.1" y="389" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">MQTT</text>
+<rect x="22" y="406" width="55.6" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="35" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="46" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">SNMP</text>
+<rect x="84.6" y="406" width="55.6" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="97.6" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="108.6" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">NMEA</text>
+<rect x="147.2" y="406" width="71.0" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="160.2" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="171.2" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">RS-485</text>
+<rect x="225.2" y="406" width="86.4" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="238.2" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="249.2" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">ENC28J60</text>
+<rect x="318.6" y="406" width="47.9" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="331.6" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="342.6" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">OTA</text>
+<rect x="373.5" y="406" width="78.7" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="386.5" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="397.5" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">Compose</text>
+<rect x="459.2" y="406" width="78.7" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="472.2" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="483.2" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">FastAPI</text>
+<rect x="544.9" y="406" width="71.0" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="557.9" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="568.9" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">OpenCV</text>
+<rect x="622.9" y="406" width="78.7" height="26" rx="13" fill="#3A2C24" fill-opacity="0.7" stroke="rgba(255,236,210,.30)"/><circle class="glow" cx="635.9" cy="419" r="2.8" fill="#E9B872"/><text class="mono" x="646.9" y="423" fill="rgba(244,237,226,.72)" font-size="12" letter-spacing="1.2">Tkinter</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="454.5" rx="21.5" fill="none" stroke="rgba(255,236,210,.30)" stroke-width="1.5"/>
+</g></svg>

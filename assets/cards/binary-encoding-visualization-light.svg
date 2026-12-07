@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 214" width="410" height="214" role="img" aria-label="binary-encoding-visualization: Python GUI that visualises line coding side by side: Unipolar, NRZ-L, NRZ-I, RZ, Manchester, Differential Manchester and AMI.">
+<defs>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.07"/><stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<linearGradient id="glz" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/><stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<clipPath id="c"><rect width="410" height="214" rx="20"/></clipPath>
+<pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#7C5A9C" opacity="0.10"/></pattern>
+<filter id="sh9" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="rgba(90,60,30,.28)"/></filter>
+</defs>
+<style>.mono{font-family:Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace}.sans{font-family:'Segoe UI', Roboto, 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}.disp{font-family:Bahnschrift, 'Segoe UI', 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}
+@keyframes rise { from { opacity:0; transform: translate3d(0,8px,0) } to { opacity:1; transform:none } }
+@keyframes dash { to { stroke-dashoffset: -28 } }
+@keyframes glow { 0%,100% { opacity:.5 } 50% { opacity:1 } }
+@keyframes sheen { 0% { transform: translateX(-170px) } 42%,100% { transform: translateX(640px) } }
+.a { animation: rise .6s cubic-bezier(.2,.8,.2,1) both }
+.d1 { animation-delay:.05s } .d2 { animation-delay:.22s } .d3 { animation-delay:.42s }
+.wire { stroke-dasharray:6 8; animation: dash 1.6s linear infinite }
+.glow { animation: glow 2.4s ease-in-out infinite }
+.sheen { animation: sheen 5.5s cubic-bezier(.4,0,.2,1) 1.2s infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+<g clip-path="url(#c)">
+<rect width="410" height="214" fill="#F1E9DC"/>
+<rect width="410" height="214" fill="url(#p)"/>
+<ellipse cx="46" cy="46" rx="150" ry="110" fill="#7C5A9C" opacity="0.2"/>
+<rect x="0" y="0" width="410" height="214" rx="20" fill="#FFFCF6" fill-opacity="0.8"/>
+<rect x="0" y="0" width="410" height="214" rx="20" fill="url(#glz)"/>
+<rect x="0.5" y="0.5" width="409" height="213" rx="19.5" fill="none" stroke="#B9A58C"/>
+<path d="M20 1.2 H390" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="1.4" stroke-linecap="round"/>
+<g class="a d1">
+<rect x="20" y="20" width="52" height="52" rx="14" fill="#7C5A9C" opacity="0.15"/>
+<rect x="20.5" y="20.5" width="51" height="51" rx="13.5" fill="none" stroke="#7C5A9C" stroke-opacity="0.45"/>
+<g transform="translate(24,24)"><g fill="none" stroke="#7C5A9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22 H8 L12 10 L17 34 L22 16 L26 26 L29 22 H41" stroke-width="2"/></g></g>
+</g>
+<g class="a d1">
+<text class="mono" x="86" y="32" fill="#7C5A9C" font-size="10.5" letter-spacing="2.2" font-weight="700">DESKTOP</text>
+<text class="mono" x="86" y="56" fill="#1C1612" font-size="15" font-weight="700">binary-encoding-visualization</text>
+</g>
+<g class="a d2">
+<rect x="342.8" y="22" width="47.2" height="24" rx="12" fill="#FFFCF6" fill-opacity="0.6" stroke="#B9A58C"/>
+<path transform="translate(351.8,27)" d="M7 1.2 l1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#B07A1E"/>
+<text class="mono" x="379.0" y="39" text-anchor="end" fill="#1C1612" font-size="13" font-weight="700">6</text>
+</g>
+<g class="a d2">
+<text class="sans" x="21" y="96" fill="#5A4A3E" font-size="12.5">Python GUI that visualises line coding side by side: Unipolar,</text>
+<text class="sans" x="21" y="113" fill="#5A4A3E" font-size="12.5">NRZ-L, NRZ-I, RZ, Manchester, Differential Manchester and AMI.</text>
+</g>
+<line x1="21" y1="139" x2="389" y2="139" stroke="#B9A58C" opacity="0.8"/>
+<line class="wire" x1="21" y1="139" x2="389" y2="139" stroke="#7C5A9C" stroke-width="1.4"/>
+<g class="a d3">
+<circle class="glow" cx="27" cy="157" r="4.5" fill="#3572A5"/>
+<text class="mono" x="37" y="161" fill="#5A4A3E" font-size="11.5">Python</text>
+<g transform="translate(92.5,150)" fill="none" stroke="#8A7868" stroke-width="1.5" stroke-linecap="round"><circle cx="3" cy="3" r="2.3"/><circle cx="3" cy="11" r="2.3"/><circle cx="12" cy="3" r="2.3"/><path d="M3 5.3 V8.7 M12 5.3 C12 10 3 8 3 8.7"/></g>
+<text class="mono" x="112.5" y="161" fill="#5A4A3E" font-size="11.5">0 forks</text>
+<text class="mono" x="21" y="178" fill="#8A7868" font-size="10.5" letter-spacing="0.6">last push 2y ago  ·  9 commits</text>
+</g>
+<g class="sheen" opacity="0.9"><rect x="0" y="0" width="70" height="214" fill="url(#sh)" transform="skewX(-16)"/></g>
+</g></svg>

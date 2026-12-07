@@ -1,0 +1,5 @@
+# Local preview renders (screenshots), never committed.
+tools/
+__pycache__/
+*.pyc
+._preview_*

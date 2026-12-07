@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" width="1280" height="250" role="img" aria-label="How the work is approached: field first, measured not assumed, built for the operator.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FBF6EE"/><stop offset="100%" stop-color="#E6DAC8"/></linearGradient>
+<radialGradient id="gl" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#A86A22" stop-opacity="0.34"/><stop offset="100%" stop-color="#A86A22" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="blur8" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter><filter id="blur18" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
+<linearGradient id="glassHi" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="rgba(255,255,255,.95)"/><stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1%" stop-color="#FFFFFF" stop-opacity="0.0"/></linearGradient>
+<linearGradient id="strand" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#A86A22" stop-opacity="0"/><stop offset="0.5%" stop-color="#C98A3F"/><stop offset="1%" stop-color="#B9572F" stop-opacity="0"/></linearGradient>
+<pattern id="p" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.8" fill="#B9A58C" opacity="0.42"/></pattern>
+<clipPath id="c"><rect width="1280" height="250" rx="22"/></clipPath>
+</defs>
+<style>.mono{font-family:Consolas, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace}.sans{font-family:'Segoe UI', Roboto, 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}.disp{font-family:Bahnschrift, 'Segoe UI', 'Helvetica Neue', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif}
+@keyframes rise { from { opacity:0; transform: translateY(12px) } to { opacity:1; transform:none } }
+@keyframes dash { to { stroke-dashoffset: -36 } }
+@keyframes glow { 0%,100% { opacity:.5 } 50% { opacity:1 } }
+@keyframes ring { 0% { opacity:.7; transform: scale(.6) } 100% { opacity:0; transform: scale(1.9) } }
+.a { animation: rise .7s cubic-bezier(.2,.8,.2,1) both }
+.wire { stroke-dasharray:6 12; animation: dash 1.8s linear infinite }
+.glow { animation: glow 2.4s ease-in-out infinite }
+.ring { transform-origin: center; transform-box: fill-box; animation: ring 2.6s cubic-bezier(.2,.6,.4,1) infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .ring { opacity:0 } }
+</style>
+<g clip-path="url(#c)">
+<rect width="1280" height="250" fill="url(#bg)"/>
+<rect width="1280" height="250" fill="url(#p)"/>
+<ellipse cx="1100" cy="20" rx="420" ry="170" fill="url(#gl)"/>
+<text class="mono" x="22" y="36" fill="#A86A22" font-size="11.5" letter-spacing="3">HOW THE WORK IS DONE</text>
+<text class="mono" x="1258" y="36" text-anchor="end" fill="#8A7868" font-size="11" letter-spacing="2">THREE RULES THAT SURVIVE CONTACT WITH HARDWARE</text>
+<g class="a" style="animation-delay:0.10s">
+<rect x="22" y="78" width="396" height="152" rx="18" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="22" y="70" width="396" height="152" rx="18" fill="#FFFCF6" fill-opacity="0.88"/><rect x="22" y="70" width="396" height="152" rx="18" fill="url(#glassHi)"/><rect x="22.5" y="70.5" width="395" height="151" rx="17.5" fill="none" stroke="#B9A58C"/><path d="M38 71.2 H402" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="64" cy="112" r="21" fill="#A86A22" fill-opacity="0.16"/><circle cx="64" cy="112" r="21" fill="none" stroke="#A86A22" stroke-width="1.4" stroke-opacity="0.85"/><circle class="ring" cx="64" cy="112" r="21" fill="none" stroke="#A86A22" stroke-width="1.2" style="animation-delay:0.0s"/><text class="mono" x="64" y="117" text-anchor="middle" fill="#A86A22" font-size="15" font-weight="700">01</text><text class="mono" x="98" y="117" fill="#1C1612" font-size="15" letter-spacing="1.6" font-weight="700">FIELD FIRST</text>
+<text class="sans" x="42" y="162" fill="#5A4A3E" font-size="12.5">Design for the layer where things break: watchdogs, brown-out</text>
+<text class="sans" x="42" y="181" fill="#5A4A3E" font-size="12.5">recovery and an OTA path, because a device you have to drive to</text>
+<text class="sans" x="42" y="200" fill="#5A4A3E" font-size="12.5">is a device that stays broken.</text>
+</g>
+<line x1="421" y1="112" x2="439" y2="112" stroke="#B9A58C" stroke-width="1.6"/><line class="wire" x1="421" y1="112" x2="439" y2="112" stroke="#A86A22" stroke-width="1.6"/><g filter="url(#glow)"><circle r="3" fill="#C98A3F"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite" path="M421 112 L439 112"/></circle></g>
+<g class="a" style="animation-delay:0.25s">
+<rect x="442" y="78" width="396" height="152" rx="18" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="442" y="70" width="396" height="152" rx="18" fill="#FFFCF6" fill-opacity="0.88"/><rect x="442" y="70" width="396" height="152" rx="18" fill="url(#glassHi)"/><rect x="442.5" y="70.5" width="395" height="151" rx="17.5" fill="none" stroke="#B9A58C"/><path d="M458 71.2 H822" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="484" cy="112" r="21" fill="#B9572F" fill-opacity="0.16"/><circle cx="484" cy="112" r="21" fill="none" stroke="#B9572F" stroke-width="1.4" stroke-opacity="0.85"/><circle class="ring" cx="484" cy="112" r="21" fill="none" stroke="#B9572F" stroke-width="1.2" style="animation-delay:0.5s"/><text class="mono" x="484" y="117" text-anchor="middle" fill="#B9572F" font-size="15" font-weight="700">02</text><text class="mono" x="518" y="117" fill="#1C1612" font-size="15" letter-spacing="1.6" font-weight="700">MEASURED, NOT ASSUMED</text>
+<text class="sans" x="462" y="162" fill="#5A4A3E" font-size="12.5">Every claim on this page is generated from the GitHub API. In</text>
+<text class="sans" x="462" y="181" fill="#5A4A3E" font-size="12.5">firmware the same rule holds: a pin, a partition table or a timing</text>
+<text class="sans" x="462" y="200" fill="#5A4A3E" font-size="12.5">budget is checked by a tool, not by memory.</text>
+</g>
+<line x1="841" y1="112" x2="859" y2="112" stroke="#B9A58C" stroke-width="1.6"/><line class="wire" x1="841" y1="112" x2="859" y2="112" stroke="#B9572F" stroke-width="1.6"/><g filter="url(#glow)"><circle r="3" fill="#C98A3F"><animateMotion dur="1.6s" begin="0.5s" repeatCount="indefinite" path="M841 112 L859 112"/></circle></g>
+<g class="a" style="animation-delay:0.40s">
+<rect x="862" y="78" width="396" height="152" rx="18" fill="#000" opacity="0.13" filter="url(#blur8)"/><rect x="862" y="70" width="396" height="152" rx="18" fill="#FFFCF6" fill-opacity="0.88"/><rect x="862" y="70" width="396" height="152" rx="18" fill="url(#glassHi)"/><rect x="862.5" y="70.5" width="395" height="151" rx="17.5" fill="none" stroke="#B9A58C"/><path d="M878 71.2 H1242" stroke="url(#rimTop)" stroke-width="1.3" stroke-linecap="round"/>
+<circle cx="904" cy="112" r="21" fill="#7C5A9C" fill-opacity="0.16"/><circle cx="904" cy="112" r="21" fill="none" stroke="#7C5A9C" stroke-width="1.4" stroke-opacity="0.85"/><circle class="ring" cx="904" cy="112" r="21" fill="none" stroke="#7C5A9C" stroke-width="1.2" style="animation-delay:1.0s"/><text class="mono" x="904" y="117" text-anchor="middle" fill="#7C5A9C" font-size="15" font-weight="700">03</text><text class="mono" x="938" y="117" fill="#1C1612" font-size="15" letter-spacing="1.6" font-weight="700">BUILT FOR THE OPERATOR</text>
+<text class="sans" x="882" y="162" fill="#5A4A3E" font-size="12.5">Dashboards and web UIs made for the person standing in front</text>
+<text class="sans" x="882" y="181" fill="#5A4A3E" font-size="12.5">of the machine: live state, plain language, no login maze.</text>
+</g>
+<rect x="0.75" y="0.75" width="1278.5" height="248.5" rx="21.5" fill="none" stroke="#B9A58C" stroke-width="1.5"/>
+</g></svg>
