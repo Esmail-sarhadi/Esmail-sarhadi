@@ -27,7 +27,7 @@
 <rect width="1280" height="456" fill="url(#bg)"/>
 <rect width="1280" height="456" fill="url(#p)"/>
 <ellipse cx="120" cy="40" rx="420" ry="130" fill="url(#gl)"/>
-<g class="a"><text class="mono" x="22" y="36" fill="#A86A22" font-size="11.5" letter-spacing="3">CAPABILITY MAP</text><text class="mono" x="22" y="66" fill="#1C1612" font-size="22" font-weight="700">What the 76 public repositories are about</text><text class="mono" x="1258" y="36" text-anchor="end" fill="#8A7868" font-size="11" letter-spacing="2">COUNTED FROM GITHUB · 2026-12-07</text></g>
+<g class="a"><text class="mono" x="22" y="36" fill="#A86A22" font-size="11.5" letter-spacing="3">CAPABILITY MAP</text><text class="mono" x="22" y="66" fill="#1C1612" font-size="22" font-weight="700">What the 77 public repositories are about</text><text class="mono" x="1258" y="36" text-anchor="end" fill="#8A7868" font-size="11" letter-spacing="2">COUNTED FROM GITHUB · 2026-12-07</text></g>
 <g class="a" style="animation-delay:0.10s">
 <rect x="22" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.14" filter="url(#blur8)"/>
 <rect x="22" y="92" width="236" height="236" rx="18" fill="#FFFCF6" fill-opacity="0.88"/>
@@ -35,14 +35,14 @@
 <rect x="22.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="#B9A58C"/>
 <path d="M40 93.2 H240" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
 <text class="mono" x="38" y="124" fill="#A86A22" font-size="12" letter-spacing="2" font-weight="700">FIRMWARE</text>
-<text class="mono" x="38" y="170" fill="#1C1612" font-size="42" font-weight="700">36</text>
-<text class="mono" x="93.0" y="170" fill="#8A7868" font-size="12">repos</text>
+<text class="mono" x="38" y="170" fill="#1C1612" font-size="42" font-weight="700">37</text>
+<text class="mono" x="97.40625" y="170" fill="#8A7868" font-size="12">repos</text>
 <text class="mono" x="242" y="170" text-anchor="end" fill="#8A7868" font-size="11">latest 2026</text>
 <rect x="38" y="184" width="204" height="7" rx="3.5" fill="#E8DCCB"/>
 <g transform="translate(38,184)"><rect class="bar" style="animation-delay:0.50s" width="204.0" height="7" rx="3.5" fill="url(#b0)"/></g>
 <text class="sans" x="38" y="216" fill="#5A4A3E" font-size="11.5">Bare-metal C/C++ on ESP32 and</text>
-<text class="sans" x="38" y="232" fill="#5A4A3E" font-size="11.5">STM32: OTA, watchdogs, on-device web</text>
-<text class="sans" x="38" y="248" fill="#5A4A3E" font-size="11.5">servers.</text>
+<text class="sans" x="38" y="232" fill="#5A4A3E" font-size="11.5">STM32: OTA, watchdogs, on-device</text>
+<text class="sans" x="38" y="248" fill="#5A4A3E" font-size="11.5">web servers.</text>
 <line x1="38" y1="271" x2="242" y2="271" stroke="#DCCFBD"/>
 <text class="mono" x="38" y="284" fill="#8A7868" font-size="10.5">· esp32-agent-skills</text>
 <text class="mono" x="38" y="298" fill="#8A7868" font-size="10.5">· heathguard</text>
@@ -56,10 +56,10 @@
 <path d="M287 93.2 H487" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
 <text class="mono" x="285" y="124" fill="#B9572F" font-size="12" letter-spacing="2" font-weight="700">INDUSTRIAL BUS</text>
 <text class="mono" x="285" y="170" fill="#1C1612" font-size="42" font-weight="700">7</text>
-<text class="mono" x="317.0" y="170" fill="#8A7868" font-size="12">repos</text>
+<text class="mono" x="319.203125" y="170" fill="#8A7868" font-size="12">repos</text>
 <text class="mono" x="489" y="170" text-anchor="end" fill="#8A7868" font-size="11">latest 2025</text>
 <rect x="285" y="184" width="204" height="7" rx="3.5" fill="#E8DCCB"/>
-<g transform="translate(285,184)"><rect class="bar" style="animation-delay:0.60s" width="39.7" height="7" rx="3.5" fill="url(#b1)"/></g>
+<g transform="translate(285,184)"><rect class="bar" style="animation-delay:0.60s" width="38.6" height="7" rx="3.5" fill="url(#b1)"/></g>
 <text class="sans" x="285" y="216" fill="#5A4A3E" font-size="11.5">RS-485 drives, SNMP agents,</text>
 <text class="sans" x="285" y="232" fill="#5A4A3E" font-size="11.5">NMEA/GPS processing and IEC 60870</text>
 <text class="sans" x="285" y="248" fill="#5A4A3E" font-size="11.5">telecontrol.</text>
@@ -76,10 +76,10 @@
 <path d="M534 93.2 H734" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
 <text class="mono" x="532" y="124" fill="#3D8A66" font-size="12" letter-spacing="2" font-weight="700">RADIO &amp; SENSING</text>
 <text class="mono" x="532" y="170" fill="#1C1612" font-size="42" font-weight="700">24</text>
-<text class="mono" x="587.0" y="170" fill="#8A7868" font-size="12">repos</text>
+<text class="mono" x="591.40625" y="170" fill="#8A7868" font-size="12">repos</text>
 <text class="mono" x="736" y="170" text-anchor="end" fill="#8A7868" font-size="11">latest 2025</text>
 <rect x="532" y="184" width="204" height="7" rx="3.5" fill="#E8DCCB"/>
-<g transform="translate(532,184)"><rect class="bar" style="animation-delay:0.70s" width="136.0" height="7" rx="3.5" fill="url(#b2)"/></g>
+<g transform="translate(532,184)"><rect class="bar" style="animation-delay:0.70s" width="132.3" height="7" rx="3.5" fill="url(#b2)"/></g>
 <text class="sans" x="532" y="216" fill="#5A4A3E" font-size="11.5">LoRa multi-node networks, Bluetooth</text>
 <text class="sans" x="532" y="232" fill="#5A4A3E" font-size="11.5">telemetry, environmental and air-quality</text>
 <text class="sans" x="532" y="248" fill="#5A4A3E" font-size="11.5">sensing.</text>
@@ -96,10 +96,10 @@
 <path d="M781 93.2 H981" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
 <text class="mono" x="779" y="124" fill="#7C5A9C" font-size="12" letter-spacing="2" font-weight="700">AI TOOLING</text>
 <text class="mono" x="779" y="170" fill="#1C1612" font-size="42" font-weight="700">11</text>
-<text class="mono" x="834.0" y="170" fill="#8A7868" font-size="12">repos</text>
+<text class="mono" x="838.40625" y="170" fill="#8A7868" font-size="12">repos</text>
 <text class="mono" x="983" y="170" text-anchor="end" fill="#8A7868" font-size="11">latest 2026</text>
 <rect x="779" y="184" width="204" height="7" rx="3.5" fill="#E8DCCB"/>
-<g transform="translate(779,184)"><rect class="bar" style="animation-delay:0.80s" width="62.3" height="7" rx="3.5" fill="url(#b3)"/></g>
+<g transform="translate(779,184)"><rect class="bar" style="animation-delay:0.80s" width="60.6" height="7" rx="3.5" fill="url(#b3)"/></g>
 <text class="sans" x="779" y="216" fill="#5A4A3E" font-size="11.5">Agent skills, self-hosted LLM gateways</text>
 <text class="sans" x="779" y="232" fill="#5A4A3E" font-size="11.5">and harnesses that verify AI output.</text>
 <line x1="779" y1="271" x2="983" y2="271" stroke="#DCCFBD"/>
@@ -114,11 +114,11 @@
 <rect x="1010.5" y="92.5" width="235" height="235" rx="17.5" fill="none" stroke="#B9A58C"/>
 <path d="M1028 93.2 H1228" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.3" stroke-linecap="round"/>
 <text class="mono" x="1026" y="124" fill="#4F6F94" font-size="12" letter-spacing="2" font-weight="700">APPS &amp; DASHBOARDS</text>
-<text class="mono" x="1026" y="170" fill="#1C1612" font-size="42" font-weight="700">25</text>
-<text class="mono" x="1081.0" y="170" fill="#8A7868" font-size="12">repos</text>
+<text class="mono" x="1026" y="170" fill="#1C1612" font-size="42" font-weight="700">26</text>
+<text class="mono" x="1085.40625" y="170" fill="#8A7868" font-size="12">repos</text>
 <text class="mono" x="1230" y="170" text-anchor="end" fill="#8A7868" font-size="11">latest 2026</text>
 <rect x="1026" y="184" width="204" height="7" rx="3.5" fill="#E8DCCB"/>
-<g transform="translate(1026,184)"><rect class="bar" style="animation-delay:0.90s" width="141.7" height="7" rx="3.5" fill="url(#b4)"/></g>
+<g transform="translate(1026,184)"><rect class="bar" style="animation-delay:0.90s" width="143.4" height="7" rx="3.5" fill="url(#b4)"/></g>
 <text class="sans" x="1026" y="216" fill="#5A4A3E" font-size="11.5">Flask and React/Next.js front-ends,</text>
 <text class="sans" x="1026" y="232" fill="#5A4A3E" font-size="11.5">Android apps in Kotlin and Compose.</text>
 <line x1="1026" y1="271" x2="1230" y2="271" stroke="#DCCFBD"/>
@@ -127,25 +127,25 @@
 <text class="mono" x="1026" y="312" fill="#8A7868" font-size="10.5">· Double-Pendulum-Simulation</text>
 </g>
 <g class="a" style="animation-delay:.6s"><text class="mono" x="22" y="358" fill="#A86A22" font-size="11.5" letter-spacing="3">STACK IN USE</text><line x1="162" y1="354" x2="1258" y2="354" stroke="#DCCFBD"/><line class="wire" x1="162" y1="354" x2="1258" y2="354" stroke="#A86A22" stroke-width="1.4"/>
-<rect x="22" y="372" width="47.9" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="35" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="46" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C++</text>
-<rect x="76.9" y="372" width="32.5" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="89.9" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="100.9" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C</text>
-<rect x="116.4" y="372" width="71.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="129.4" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="140.4" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Python</text>
-<rect x="194.4" y="372" width="71.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="207.4" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="218.4" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Kotlin</text>
-<rect x="272.4" y="372" width="101.8" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="285.4" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="296.4" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">TypeScript</text>
-<rect x="381.2" y="372" width="101.8" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="394.2" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="405.2" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">JavaScript</text>
-<rect x="490.0" y="372" width="40.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="503.0" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="514.0" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C#</text>
-<rect x="537.2" y="372" width="63.3" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="550.2" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="561.2" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">ESP32</text>
-<rect x="607.5" y="372" width="55.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="620.5" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="631.5" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">LoRa</text>
-<rect x="670.1" y="372" width="55.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="683.1" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="694.1" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">MQTT</text>
-<rect x="22" y="406" width="55.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="35" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="46" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">SNMP</text>
-<rect x="84.6" y="406" width="55.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="97.6" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="108.6" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">NMEA</text>
-<rect x="147.2" y="406" width="71.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="160.2" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="171.2" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">RS-485</text>
-<rect x="225.2" y="406" width="86.4" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="238.2" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="249.2" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">ENC28J60</text>
-<rect x="318.6" y="406" width="47.9" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="331.6" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="342.6" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">OTA</text>
-<rect x="373.5" y="406" width="78.7" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="386.5" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="397.5" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Compose</text>
-<rect x="459.2" y="406" width="78.7" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="472.2" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="483.2" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">FastAPI</text>
-<rect x="544.9" y="406" width="71.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="557.9" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="568.9" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">OpenCV</text>
-<rect x="622.9" y="406" width="78.7" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="635.9" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="646.9" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Tkinter</text>
+<rect x="22" y="372" width="50.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="35" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="46" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C++</text>
+<rect x="79.009375" y="372" width="33.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="92.009375" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="103.009375" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C</text>
+<rect x="119.2125" y="372" width="75.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="132.2125" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="143.2125" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Python</text>
+<rect x="201.43125" y="372" width="75.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="214.43125" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="225.43125" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Kotlin</text>
+<rect x="283.65" y="372" width="108.8" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="296.65" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="307.65" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">TypeScript</text>
+<rect x="399.48125" y="372" width="108.8" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="412.48125" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="423.48125" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">JavaScript</text>
+<rect x="515.3125" y="372" width="41.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="528.3125" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="539.3125" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">C#</text>
+<rect x="563.91875" y="372" width="66.8" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="576.91875" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="587.91875" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">ESP32</text>
+<rect x="637.734375" y="372" width="58.4" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="650.734375" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="661.734375" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">LoRa</text>
+<rect x="703.146875" y="372" width="58.4" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="716.146875" cy="385" r="2.8" fill="#A86A22"/><text class="mono" x="727.146875" y="389" fill="#5A4A3E" font-size="12" letter-spacing="1.2">MQTT</text>
+<rect x="22" y="406" width="58.4" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="35" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="46" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">SNMP</text>
+<rect x="87.4125" y="406" width="58.4" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="100.4125" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="111.4125" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">NMEA</text>
+<rect x="152.825" y="406" width="75.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="165.825" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="176.825" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">RS-485</text>
+<rect x="235.04375" y="406" width="92.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="248.04375" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="259.04375" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">ENC28J60</text>
+<rect x="334.06875" y="406" width="50.0" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="347.06875" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="358.06875" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">OTA</text>
+<rect x="391.078125" y="406" width="83.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="404.078125" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="415.078125" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Compose</text>
+<rect x="481.7" y="406" width="83.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="494.7" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="505.7" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">FastAPI</text>
+<rect x="572.321875" y="406" width="75.2" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="585.321875" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="596.321875" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">OpenCV</text>
+<rect x="654.540625" y="406" width="83.6" height="26" rx="13" fill="#FFFCF6" fill-opacity="0.7" stroke="#B9A58C"/><circle class="glow" cx="667.540625" cy="419" r="2.8" fill="#A86A22"/><text class="mono" x="678.540625" y="423" fill="#5A4A3E" font-size="12" letter-spacing="1.2">Tkinter</text>
 </g>
 <rect x="0.75" y="0.75" width="1278.5" height="454.5" rx="21.5" fill="none" stroke="#B9A58C" stroke-width="1.5"/>
 </g></svg>

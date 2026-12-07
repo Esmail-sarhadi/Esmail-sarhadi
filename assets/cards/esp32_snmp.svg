@@ -36,22 +36,22 @@
 <text class="mono" x="86" y="56" fill="#F4EDE2" font-size="18" font-weight="700">esp32_snmp</text>
 </g>
 <g class="a d2">
-<rect x="342.8" y="22" width="47.2" height="24" rx="12" fill="#3A2C24" fill-opacity="0.6" stroke="rgba(255,236,210,.30)"/>
-<path transform="translate(351.8,27)" d="M7 1.2 l1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#E9B872"/>
+<rect x="342.2" y="22" width="47.8" height="24" rx="12" fill="#3A2C24" fill-opacity="0.6" stroke="rgba(255,236,210,.30)"/>
+<path transform="translate(351.2,27)" d="M7 1.2 l1.9 3.9 4.3 .6 -3.1 3 .7 4.3 -3.8 -2 -3.8 2 .7 -4.3 -3.1 -3 4.3 -.6 Z" fill="#E9B872"/>
 <text class="mono" x="379.0" y="39" text-anchor="end" fill="#F4EDE2" font-size="13" font-weight="700">2</text>
 </g>
 <g class="a d2">
-<text class="sans" x="21" y="96" fill="rgba(244,237,226,.72)" font-size="12.5">SNMP v2 agent on an ESP32 over Ethernet (ENC28J60) and Wi-Fi,</text>
-<text class="sans" x="21" y="113" fill="rgba(244,237,226,.72)" font-size="12.5">so a microcontroller shows up as a first-class node in network</text>
-<text class="sans" x="21" y="130" fill="rgba(244,237,226,.72)" font-size="12.5">monitoring.</text>
+<text class="sans" x="21" y="96" fill="rgba(244,237,226,.72)" font-size="12.5">SNMP v2 agent on an ESP32 over Ethernet (ENC28J60) and</text>
+<text class="sans" x="21" y="113" fill="rgba(244,237,226,.72)" font-size="12.5">Wi-Fi, so a microcontroller shows up as a first-class node in</text>
+<text class="sans" x="21" y="130" fill="rgba(244,237,226,.72)" font-size="12.5">network monitoring.</text>
 </g>
 <line x1="21" y1="156" x2="389" y2="156" stroke="rgba(255,236,210,.30)" opacity="0.8"/>
 <line class="wire" x1="21" y1="156" x2="389" y2="156" stroke="#E08A5A" stroke-width="1.4"/>
 <g class="a d3">
 <circle class="glow" cx="27" cy="174" r="4.5" fill="#f34b7d"/>
 <text class="mono" x="37" y="178" fill="rgba(244,237,226,.72)" font-size="11.5">C++</text>
-<g transform="translate(73.75,167)" fill="none" stroke="rgba(244,237,226,.50)" stroke-width="1.5" stroke-linecap="round"><circle cx="3" cy="3" r="2.3"/><circle cx="3" cy="11" r="2.3"/><circle cx="12" cy="3" r="2.3"/><path d="M3 5.3 V8.7 M12 5.3 C12 10 3 8 3 8.7"/></g>
-<text class="mono" x="93.75" y="178" fill="rgba(244,237,226,.72)" font-size="11.5">0 forks</text>
+<g transform="translate(75.70703125,167)" fill="none" stroke="rgba(244,237,226,.50)" stroke-width="1.5" stroke-linecap="round"><circle cx="3" cy="3" r="2.3"/><circle cx="3" cy="11" r="2.3"/><circle cx="12" cy="3" r="2.3"/><path d="M3 5.3 V8.7 M12 5.3 C12 10 3 8 3 8.7"/></g>
+<text class="mono" x="95.70703125" y="178" fill="rgba(244,237,226,.72)" font-size="11.5">0 forks</text>
 <text class="mono" x="21" y="195" fill="rgba(244,237,226,.50)" font-size="10.5" letter-spacing="0.6">last push 1y ago  ·  21 commits</text>
 </g>
 <g class="sheen" opacity="0.5"><rect x="0" y="0" width="70" height="214" fill="url(#sh)" transform="skewX(-16)"/></g>

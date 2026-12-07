@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-07T16:51:27Z",
+ "generated_at": "2026-12-07T21:46:34Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
   "created": "2018-12-09",
   "followers": 21,
   "following": 6,
-  "public_repos": 96,
-  "own_repos": 76,
+  "public_repos": 97,
+  "own_repos": 77,
   "forked_repos": 20,
   "pull_requests": 51,
   "issues": 14,
@@ -15,12 +15,12 @@
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 791,
-  "last_year_commits": 714,
+  "last_year_total": 792,
+  "last_year_commits": 710,
   "last_year_prs": 31,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 30,
+  "active_days_last_year": 32,
   "years": [
    2026,
    2025,
@@ -2177,13 +2177,13 @@
    },
    {
     "date": "2026-11-29",
-    "contributionCount": 0,
+    "contributionCount": 1,
     "weekday": 0,
-    "color": "#ebedf0"
+    "color": "#9be9a8"
    },
    {
     "date": "2026-11-30",
-    "contributionCount": 15,
+    "contributionCount": 14,
     "weekday": 1,
     "color": "#40c463"
    },
@@ -2225,9 +2225,9 @@
    },
    {
     "date": "2026-12-07",
-    "contributionCount": 0,
+    "contributionCount": 1,
     "weekday": 1,
-    "color": "#ebedf0"
+    "color": "#9be9a8"
    }
   ]
  },
@@ -2236,9 +2236,9 @@
    "HTML": 40,
    "C++": 12,
    "Python": 11,
+   "JavaScript": 3,
    "Kotlin": 2,
    "C": 2,
-   "JavaScript": 2,
    "CSS": 1,
    "Astro": 1,
    "C#": 1,
@@ -2246,11 +2246,11 @@
   },
   "by_bytes": {
    "Python": 3987622,
-   "HTML": 1360366,
+   "HTML": 1361777,
    "Kotlin": 802977,
    "TypeScript": 699170,
-   "JavaScript": 498125,
-   "CSS": 342802,
+   "JavaScript": 549689,
+   "CSS": 362732,
    "C++": 270181,
    "Shell": 146035,
    "C": 98233,
@@ -2798,8 +2798,8 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 69,
-   "pushed_at": "2026-09-25T11:13:07Z",
+   "commits": 70,
+   "pushed_at": "2026-12-07T21:45:48Z",
    "created_at": "2024-07-07T10:13:39Z",
    "kb": 292
   },
@@ -4220,6 +4220,42 @@
    "pushed_at": "2025-01-06T06:39:17Z",
    "created_at": "2025-01-06T06:38:23Z",
    "kb": 397
+  },
+  {
+   "name": "Esmail-sarhadi.github.io",
+   "description": "Personal site of Esmail Sarhadi — embedded systems and industrial IoT. React + Vite, EN/FA, light/dark; every number is read from the GitHub API.",
+   "url": "https://github.com/Esmail-sarhadi/Esmail-sarhadi.github.io",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "JavaScript",
+   "language_color": "#f1e05a",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 51564
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 19930
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 1411
+    }
+   ],
+   "topics": [],
+   "license": null,
+   "release": null,
+   "commits": 2,
+   "pushed_at": "2026-12-07T21:32:34Z",
+   "created_at": "2026-12-07T21:31:37Z",
+   "kb": 0
   },
   {
    "name": "esp32-agent-skills-site",
