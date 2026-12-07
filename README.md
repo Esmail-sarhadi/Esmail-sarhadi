@@ -115,7 +115,7 @@ Star, fork, release and last-push values on the cards are generated from the Git
 <img width="49%" src="https://streak-stats.demolab.com/?user=esmail-sarhadi&background=1A1310&border=5A4634&stroke=E9B872&ring=E9B872&fire=E08A5A&currStreakNum=F4EDE2&currStreakLabel=F6D7A4&sideNums=D9C7B2&sideLabels=A08D7A&dates=8A7868&excludeDaysLabel=8A7868" alt="GitHub streak stats" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=esmail-sarhadi&theme=github_dark" alt="Most committed languages" />
 
-<img width="100%" src="assets/github-snake.svg" alt="Contribution snake animation" />
+<img width="100%" src="https://raw.githubusercontent.com/Esmail-sarhadi/Esmail-sarhadi/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
 
 </div>
 
