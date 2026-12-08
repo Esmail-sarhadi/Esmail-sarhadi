@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:46:34Z",
+ "generated_at": "2026-12-08T14:28:19Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
@@ -15,12 +15,12 @@
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 792,
-  "last_year_commits": 710,
+  "last_year_total": 796,
+  "last_year_commits": 714,
   "last_year_prs": 31,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 32,
+  "active_days_last_year": 33,
   "years": [
    2026,
    2025,
@@ -2228,14 +2228,20 @@
     "contributionCount": 1,
     "weekday": 1,
     "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-08",
+    "contributionCount": 4,
+    "weekday": 2,
+    "color": "#9be9a8"
    }
   ]
  },
  "languages": {
   "by_repo": {
-   "HTML": 40,
+   "HTML": 39,
+   "Python": 12,
    "C++": 12,
-   "Python": 11,
    "JavaScript": 3,
    "Kotlin": 2,
    "C": 2,
@@ -2245,8 +2251,8 @@
    "TypeScript": 1
   },
   "by_bytes": {
-   "Python": 3987622,
-   "HTML": 1361777,
+   "Python": 4088352,
+   "HTML": 1303669,
    "Kotlin": 802977,
    "TypeScript": 699170,
    "JavaScript": 549689,
@@ -2781,27 +2787,27 @@
    "forks": 1,
    "fork": false,
    "archived": false,
-   "language": "HTML",
-   "language_color": "#e34c26",
+   "language": "Python",
+   "language_color": "#3572A5",
    "languages": [
-    {
-     "name": "HTML",
-     "color": "#e34c26",
-     "size": 60172
-    },
     {
      "name": "Python",
      "color": "#3572A5",
-     "size": 5077
+     "size": 105807
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 2064
     }
    ],
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 70,
-   "pushed_at": "2026-12-07T21:45:48Z",
+   "commits": 72,
+   "pushed_at": "2026-12-07T21:59:30Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 292
+   "kb": 432
   },
   {
    "name": "resume-html-css",
@@ -4255,7 +4261,7 @@
    "commits": 2,
    "pushed_at": "2026-12-07T21:32:34Z",
    "created_at": "2026-12-07T21:31:37Z",
-   "kb": 0
+   "kb": 55
   },
   {
    "name": "esp32-agent-skills-site",

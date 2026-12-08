@@ -186,7 +186,7 @@
 <line x1="928" y1="205" x2="1206" y2="205" stroke="rgba(255,236,210,.14)"/>
 <rect x="928" y="207" width="3" height="17" rx="1.5" fill="#D3B2EA"/>
 <text class="mono" x="940" y="220" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">CONTRIBUTIONS / YR</text>
-<text class="mono" x="1206" y="221" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">792</text>
+<text class="mono" x="1206" y="221" text-anchor="end" fill="#F4EDE2" font-size="20" font-weight="700">796</text>
 <line x1="928" y1="242" x2="1206" y2="242" stroke="rgba(255,236,210,.14)"/>
 <rect x="928" y="244" width="3" height="17" rx="1.5" fill="#F0A988"/>
 <text class="mono" x="940" y="257" fill="rgba(244,237,226,.72)" font-size="11.5" letter-spacing="1.6">ON GITHUB SINCE</text>
