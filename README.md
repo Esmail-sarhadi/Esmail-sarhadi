@@ -12,7 +12,7 @@
 <div align="center">
 
 <!-- badges:start -->
-[![public projects](https://img.shields.io/badge/public_projects-77-E9B872?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
+[![public projects](https://img.shields.io/badge/public_projects-78-E9B872?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
 [![stars earned](https://img.shields.io/badge/stars_earned-241-E08A5A?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
 [![followers](https://img.shields.io/github/followers/Esmail-sarhadi?label=followers&style=flat-square&color=9FD3B6&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=followers)
 <!-- badges:end -->

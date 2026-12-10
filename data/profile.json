@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-08T14:28:19Z",
+ "generated_at": "2026-12-10T18:13:46Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
   "created": "2018-12-09",
   "followers": 21,
-  "following": 6,
-  "public_repos": 97,
-  "own_repos": 77,
+  "following": 7,
+  "public_repos": 98,
+  "own_repos": 78,
   "forked_repos": 20,
-  "pull_requests": 51,
+  "pull_requests": 54,
   "issues": 14,
   "stars_received": 241,
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 796,
-  "last_year_commits": 714,
-  "last_year_prs": 31,
+  "last_year_total": 816,
+  "last_year_commits": 730,
+  "last_year_prs": 34,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 33,
+  "active_days_last_year": 35,
   "years": [
    2026,
    2025,
@@ -2231,15 +2231,27 @@
    },
    {
     "date": "2026-12-08",
-    "contributionCount": 4,
+    "contributionCount": 16,
     "weekday": 2,
+    "color": "#40c463"
+   },
+   {
+    "date": "2026-12-09",
+    "contributionCount": 6,
+    "weekday": 3,
+    "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-10",
+    "contributionCount": 2,
+    "weekday": 4,
     "color": "#9be9a8"
    }
   ]
  },
  "languages": {
   "by_repo": {
-   "HTML": 39,
+   "HTML": 40,
    "Python": 12,
    "C++": 12,
    "JavaScript": 3,
@@ -2251,16 +2263,16 @@
    "TypeScript": 1
   },
   "by_bytes": {
-   "Python": 4088352,
-   "HTML": 1303669,
+   "Python": 4094987,
+   "HTML": 2506386,
    "Kotlin": 802977,
    "TypeScript": 699170,
-   "JavaScript": 549689,
-   "CSS": 362732,
+   "JavaScript": 596737,
+   "CSS": 367246,
    "C++": 270181,
    "Shell": 146035,
    "C": 98233,
-   "Astro": 41223,
+   "Astro": 77795,
    "C#": 23758,
    "PowerShell": 15501,
    "PHP": 3516,
@@ -2317,9 +2329,9 @@
     "pre": false
    },
    "commits": 631,
-   "pushed_at": "2026-12-07T15:46:48Z",
+   "pushed_at": "2026-12-09T08:45:43Z",
    "created_at": "2026-10-31T10:21:26Z",
-   "kb": 5054
+   "kb": 5494
   },
   {
    "name": "heathguard",
@@ -2409,9 +2421,9 @@
    "license": "MIT",
    "release": null,
    "commits": 4,
-   "pushed_at": "2024-07-26T09:38:28Z",
+   "pushed_at": "2026-12-10T12:58:39Z",
    "created_at": "2024-07-26T07:38:30Z",
-   "kb": 735
+   "kb": 743
   },
   {
    "name": "binary-encoding-visualization",
@@ -2804,10 +2816,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 72,
-   "pushed_at": "2026-12-07T21:59:30Z",
+   "commits": 73,
+   "pushed_at": "2026-12-09T17:18:43Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 432
+   "kb": 472
   },
   {
    "name": "resume-html-css",
@@ -4228,6 +4240,52 @@
    "kb": 397
   },
   {
+   "name": "codebrew.ui",
+   "description": "UI animations, built in code. 22 vertical reels (HTML + CSS + GSAP) with source, covers, captions and hashtags — @codebrew.ui",
+   "url": "https://github.com/Esmail-sarhadi/codebrew.ui",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "HTML",
+   "language_color": "#e34c26",
+   "languages": [
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 1202717
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 47048
+    },
+    {
+     "name": "Astro",
+     "color": "#ff5a03",
+     "size": 36572
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "size": 6635
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 4514
+    }
+   ],
+   "topics": [],
+   "license": "NOASSERTION",
+   "release": null,
+   "commits": 16,
+   "pushed_at": "2026-12-09T04:49:04Z",
+   "created_at": "2026-12-08T14:39:00Z",
+   "kb": 97021
+  },
+  {
    "name": "Esmail-sarhadi.github.io",
    "description": "Personal site of Esmail Sarhadi — embedded systems and industrial IoT. React + Vite, EN/FA, light/dark; every number is read from the GitHub API.",
    "url": "https://github.com/Esmail-sarhadi/Esmail-sarhadi.github.io",
@@ -4379,12 +4437,12 @@
     {
      "name": "Python",
      "color": "#3572A5",
-     "size": 2479062
+     "size": 2697488
     },
     {
      "name": "JavaScript",
      "color": "#f1e05a",
-     "size": 302390
+     "size": 339651
     },
     {
      "name": "TypeScript",
@@ -4394,17 +4452,17 @@
     {
      "name": "Shell",
      "color": "#89e051",
-     "size": 107983
+     "size": 108455
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "size": 57126
+     "size": 65119
     },
     {
      "name": "PowerShell",
      "color": "#012456",
-     "size": 9820
+     "size": 9813
     }
    ],
    "topics": [],
@@ -4414,10 +4472,10 @@
     "date": "2026-11-30T07:46:43Z",
     "pre": true
    },
-   "commits": 104,
-   "pushed_at": "2026-11-30T22:17:42Z",
+   "commits": 139,
+   "pushed_at": "2026-12-10T12:28:40Z",
    "created_at": "2026-11-29T20:44:54Z",
-   "kb": 38081
+   "kb": 38606
   },
   {
    "name": "espresso-english-android",
