@@ -12,8 +12,8 @@
 <div align="center">
 
 <!-- badges:start -->
-[![پروژه‌های عمومی](https://img.shields.io/badge/پروژه‌های_عمومی-78-E9B872?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
-[![ستاره](https://img.shields.io/badge/ستاره-241-E08A5A?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
+[![پروژه‌های عمومی](https://img.shields.io/badge/پروژه‌های_عمومی-80-E9B872?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
+[![ستاره](https://img.shields.io/badge/ستاره-240-E08A5A?style=flat-square&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=repositories)
 [![دنبال‌کنندگان](https://img.shields.io/github/followers/Esmail-sarhadi?label=دنبال‌کنندگان&style=flat-square&color=9FD3B6&labelColor=1A1310)](https://github.com/Esmail-sarhadi?tab=followers)
 <!-- badges:end -->
 [![English](https://img.shields.io/badge/ENGLISH-F6D7A4?style=flat-square&labelColor=1A1310)](README.md)

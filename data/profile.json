@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-10T18:13:46Z",
+ "generated_at": "2026-12-11T19:36:57Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
   "created": "2018-12-09",
   "followers": 21,
   "following": 7,
-  "public_repos": 98,
-  "own_repos": 78,
+  "public_repos": 100,
+  "own_repos": 80,
   "forked_repos": 20,
   "pull_requests": 54,
   "issues": 14,
-  "stars_received": 241,
+  "stars_received": 240,
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 816,
-  "last_year_commits": 730,
+  "last_year_total": 841,
+  "last_year_commits": 753,
   "last_year_prs": 34,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 35,
+  "active_days_last_year": 36,
   "years": [
    2026,
    2025,
@@ -2243,9 +2243,15 @@
    },
    {
     "date": "2026-12-10",
-    "contributionCount": 2,
+    "contributionCount": 14,
     "weekday": 4,
-    "color": "#9be9a8"
+    "color": "#40c463"
+   },
+   {
+    "date": "2026-12-11",
+    "contributionCount": 13,
+    "weekday": 5,
+    "color": "#40c463"
    }
   ]
  },
@@ -2255,28 +2261,28 @@
    "Python": 12,
    "C++": 12,
    "JavaScript": 3,
+   "TypeScript": 3,
    "Kotlin": 2,
    "C": 2,
    "CSS": 1,
    "Astro": 1,
-   "C#": 1,
-   "TypeScript": 1
+   "C#": 1
   },
   "by_bytes": {
-   "Python": 4094987,
-   "HTML": 2506386,
+   "TypeScript": 55827252,
+   "JavaScript": 5854508,
+   "Python": 4156230,
+   "HTML": 2507170,
    "Kotlin": 802977,
-   "TypeScript": 699170,
-   "JavaScript": 596737,
-   "CSS": 367246,
+   "CSS": 492370,
    "C++": 270181,
-   "Shell": 146035,
+   "Shell": 218399,
    "C": 98233,
    "Astro": 77795,
    "C#": 23758,
+   "Dockerfile": 18902,
    "PowerShell": 15501,
-   "PHP": 3516,
-   "Dockerfile": 254
+   "PHP": 3516
   }
  },
  "repos": [
@@ -2285,7 +2291,7 @@
    "description": "Two hundred and one agent skills and ten checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board. Installable as a Claude Code plugin.",
    "url": "https://github.com/Esmail-sarhadi/esp32-agent-skills",
    "homepage": "https://esmail-sarhadi.github.io/esp32-agent-skills/",
-   "stars": 17,
+   "stars": 16,
    "forks": 8,
    "fork": false,
    "archived": false,
@@ -2816,10 +2822,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 73,
-   "pushed_at": "2026-12-09T17:18:43Z",
+   "commits": 74,
+   "pushed_at": "2026-12-10T18:53:02Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 472
+   "kb": 532
   },
   {
    "name": "resume-html-css",
@@ -3863,6 +3869,61 @@
    "kb": 104
   },
   {
+   "name": "AutoZcoder",
+   "description": "A self-hosted gateway for the ZCode coding-plan API (GLM-5.4 - GLM-5.3-Flash), bundled with an account generator",
+   "url": "https://github.com/Esmail-sarhadi/AutoZcoder",
+   "homepage": "",
+   "stars": 1,
+   "forks": 0,
+   "fork": true,
+   "archived": false,
+   "language": "Python",
+   "language_color": "#3572A5",
+   "languages": [
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "size": 2697488
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 339651
+    },
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "size": 193982
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "size": 108455
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 65119
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "size": 9813
+    }
+   ],
+   "topics": [],
+   "license": "MIT",
+   "release": {
+    "tag": "v3.0.0-build",
+    "date": "2026-11-30T07:46:43Z",
+    "pre": true
+   },
+   "commits": 139,
+   "pushed_at": "2026-12-11T15:25:58Z",
+   "created_at": "2026-11-29T20:44:54Z",
+   "kb": 38657
+  },
+  {
    "name": "sarbazi_2",
    "description": "",
    "url": "https://github.com/Esmail-sarhadi/sarbazi_2",
@@ -4240,6 +4301,102 @@
    "kb": 397
   },
   {
+   "name": "frameyar-site",
+   "description": "Frameyar (فریم‌یار) — bilingual marketing site for the Persian-first HTML-to-video studio",
+   "url": "https://github.com/Esmail-sarhadi/frameyar-site",
+   "homepage": "https://frameyar.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "TypeScript",
+   "language_color": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "size": 50281
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 30958
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "size": 15977
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 784
+    }
+   ],
+   "topics": [],
+   "license": null,
+   "release": null,
+   "commits": 3,
+   "pushed_at": "2026-12-11T17:31:40Z",
+   "created_at": "2026-12-11T17:02:40Z",
+   "kb": 12337
+  },
+  {
+   "name": "frameyar",
+   "description": "Frameyar (فریم‌یار) — Persian-first HTML-to-video studio: write HTML, pick a template, render MP4 locally",
+   "url": "https://github.com/Esmail-sarhadi/frameyar",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "TypeScript",
+   "language_color": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "size": 55077801
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 5257771
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 94166
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "size": 72364
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "size": 45266
+    },
+    {
+     "name": "Dockerfile",
+     "color": "#384d54",
+     "size": 18648
+    }
+   ],
+   "topics": [],
+   "license": "Apache-2.0",
+   "release": {
+    "tag": "v0.10.30-fa1",
+    "date": "2026-12-11T17:24:09Z",
+    "pre": false
+   },
+   "commits": 20,
+   "pushed_at": "2026-12-11T17:25:05Z",
+   "created_at": "2026-12-11T16:26:58Z",
+   "kb": 90216
+  },
+  {
    "name": "codebrew.ui",
    "description": "UI animations, built in code. 22 vertical reels (HTML + CSS + GSAP) with source, covers, captions and hashtags — @codebrew.ui",
    "url": "https://github.com/Esmail-sarhadi/codebrew.ui",
@@ -4413,69 +4570,14 @@
    "topics": [],
    "license": "MIT",
    "release": {
-    "tag": "v3.0.0-build",
-    "date": "2026-11-30T08:37:38Z",
+    "tag": "v3.1.0",
+    "date": "2026-12-11T09:07:47Z",
     "pre": false
    },
-   "commits": 7,
-   "pushed_at": "2026-11-30T09:15:57Z",
+   "commits": 8,
+   "pushed_at": "2026-12-11T09:11:03Z",
    "created_at": "2026-11-30T08:25:14Z",
-   "kb": 5375
-  },
-  {
-   "name": "AutoZcoder",
-   "description": "A self-hosted gateway for the ZCode coding-plan API (GLM-5.4 - GLM-5.3-Flash), bundled with an account generator",
-   "url": "https://github.com/Esmail-sarhadi/AutoZcoder",
-   "homepage": "",
-   "stars": 0,
-   "forks": 0,
-   "fork": true,
-   "archived": false,
-   "language": "Python",
-   "language_color": "#3572A5",
-   "languages": [
-    {
-     "name": "Python",
-     "color": "#3572A5",
-     "size": 2697488
-    },
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "size": 339651
-    },
-    {
-     "name": "TypeScript",
-     "color": "#3178c6",
-     "size": 193982
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "size": 108455
-    },
-    {
-     "name": "CSS",
-     "color": "#663399",
-     "size": 65119
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "size": 9813
-    }
-   ],
-   "topics": [],
-   "license": "MIT",
-   "release": {
-    "tag": "v3.0.0-build",
-    "date": "2026-11-30T07:46:43Z",
-    "pre": true
-   },
-   "commits": 139,
-   "pushed_at": "2026-12-10T12:28:40Z",
-   "created_at": "2026-11-29T20:44:54Z",
-   "kb": 38606
+   "kb": 37724
   },
   {
    "name": "espresso-english-android",
