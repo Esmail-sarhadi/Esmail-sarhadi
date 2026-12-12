@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:36:57Z",
+ "generated_at": "2026-12-12T18:16:18Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
@@ -15,12 +15,12 @@
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 841,
-  "last_year_commits": 753,
+  "last_year_total": 848,
+  "last_year_commits": 760,
   "last_year_prs": 34,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 36,
+  "active_days_last_year": 37,
   "years": [
    2026,
    2025,
@@ -2252,6 +2252,12 @@
     "contributionCount": 13,
     "weekday": 5,
     "color": "#40c463"
+   },
+   {
+    "date": "2026-12-12",
+    "contributionCount": 7,
+    "weekday": 6,
+    "color": "#9be9a8"
    }
   ]
  },
@@ -2269,12 +2275,12 @@
    "C#": 1
   },
   "by_bytes": {
-   "TypeScript": 55827252,
+   "TypeScript": 55830596,
    "JavaScript": 5854508,
    "Python": 4156230,
    "HTML": 2507170,
    "Kotlin": 802977,
-   "CSS": 492370,
+   "CSS": 493006,
    "C++": 270181,
    "Shell": 218399,
    "C": 98233,
@@ -2822,10 +2828,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 74,
-   "pushed_at": "2026-12-10T18:53:02Z",
+   "commits": 75,
+   "pushed_at": "2026-12-11T20:03:15Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 532
+   "kb": 592
   },
   {
    "name": "resume-html-css",
@@ -4315,12 +4321,12 @@
     {
      "name": "TypeScript",
      "color": "#3178c6",
-     "size": 50281
+     "size": 53625
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "size": 30958
+     "size": 31594
     },
     {
      "name": "Python",
@@ -4336,10 +4342,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 3,
-   "pushed_at": "2026-12-11T17:31:40Z",
+   "commits": 8,
+   "pushed_at": "2026-12-12T08:12:41Z",
    "created_at": "2026-12-11T17:02:40Z",
-   "kb": 12337
+   "kb": 138896
   },
   {
    "name": "frameyar",
@@ -4391,10 +4397,10 @@
     "date": "2026-12-11T17:24:09Z",
     "pre": false
    },
-   "commits": 20,
-   "pushed_at": "2026-12-11T17:25:05Z",
+   "commits": 22,
+   "pushed_at": "2026-12-12T07:31:45Z",
    "created_at": "2026-12-11T16:26:58Z",
-   "kb": 90216
+   "kb": 72139
   },
   {
    "name": "codebrew.ui",

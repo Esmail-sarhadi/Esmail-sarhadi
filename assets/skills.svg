@@ -27,7 +27,7 @@
 <rect width="1280" height="456" fill="url(#bg)"/>
 <rect width="1280" height="456" fill="url(#p)"/>
 <ellipse cx="120" cy="40" rx="420" ry="130" fill="url(#gl)"/>
-<g class="a"><text class="mono" x="22" y="36" fill="#E9B872" font-size="11.5" letter-spacing="3">CAPABILITY MAP</text><text class="mono" x="22" y="66" fill="#F4EDE2" font-size="22" font-weight="700">What the 80 public repositories are about</text><text class="mono" x="1258" y="36" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11" letter-spacing="2">COUNTED FROM GITHUB · 2026-12-11</text></g>
+<g class="a"><text class="mono" x="22" y="36" fill="#E9B872" font-size="11.5" letter-spacing="3">CAPABILITY MAP</text><text class="mono" x="22" y="66" fill="#F4EDE2" font-size="22" font-weight="700">What the 80 public repositories are about</text><text class="mono" x="1258" y="36" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11" letter-spacing="2">COUNTED FROM GITHUB · 2026-12-12</text></g>
 <g class="a" style="animation-delay:0.10s">
 <rect x="22" y="100" width="236" height="236" rx="18" fill="#000" opacity="0.38" filter="url(#blur8)"/>
 <rect x="22" y="92" width="236" height="236" rx="18" fill="#2E231D" fill-opacity="0.92"/>
