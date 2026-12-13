@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:16:18Z",
+ "generated_at": "2026-12-13T17:44:54Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
@@ -11,7 +11,7 @@
   "forked_repos": 20,
   "pull_requests": 54,
   "issues": 14,
-  "stars_received": 240,
+  "stars_received": 241,
   "forks_received": 13
  },
  "contributions": {
@@ -33,48 +33,6 @@
    2018
   ],
   "calendar": [
-   {
-    "date": "2025-12-07",
-    "contributionCount": 0,
-    "weekday": 0,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-08",
-    "contributionCount": 0,
-    "weekday": 1,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-09",
-    "contributionCount": 0,
-    "weekday": 2,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-10",
-    "contributionCount": 0,
-    "weekday": 3,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-11",
-    "contributionCount": 0,
-    "weekday": 4,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-12",
-    "contributionCount": 0,
-    "weekday": 5,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-13",
-    "contributionCount": 0,
-    "weekday": 6,
-    "color": "#ebedf0"
-   },
    {
     "date": "2025-12-14",
     "contributionCount": 0,
@@ -2258,6 +2216,12 @@
     "contributionCount": 7,
     "weekday": 6,
     "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-13",
+    "contributionCount": 0,
+    "weekday": 0,
+    "color": "#ebedf0"
    }
   ]
  },
@@ -2297,7 +2261,7 @@
    "description": "Two hundred and one agent skills and ten checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board. Installable as a Claude Code plugin.",
    "url": "https://github.com/Esmail-sarhadi/esp32-agent-skills",
    "homepage": "https://esmail-sarhadi.github.io/esp32-agent-skills/",
-   "stars": 16,
+   "stars": 17,
    "forks": 8,
    "fork": false,
    "archived": false,
@@ -2828,10 +2792,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 75,
-   "pushed_at": "2026-12-11T20:03:15Z",
+   "commits": 76,
+   "pushed_at": "2026-12-12T18:53:17Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 592
+   "kb": 646
   },
   {
    "name": "resume-html-css",
