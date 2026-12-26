@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Firmware that survives the field. Esmail Sarhadi, embedded systems and industrial IoT engineer. 80 public projects, 241 GitHub stars.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Firmware that survives the field. Esmail Sarhadi, embedded systems and industrial IoT engineer. 80 public projects, 240 GitHub stars.">
 <defs>
 <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.9" fill="#1E4A78" opacity="0.42"/></pattern><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#14304F" stroke-width="1" opacity="0.7"/></pattern>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FBF6EE"/><stop offset="45%" stop-color="#F1E9DC"/><stop offset="100%" stop-color="#E6DAC8"/></linearGradient>
@@ -178,7 +178,7 @@
 <line x1="928" y1="131" x2="1206" y2="131" stroke="#D9CBB8"/>
 <rect x="928" y="133" width="3" height="17" rx="1.5" fill="#B9572F"/>
 <text class="mono" x="940" y="146" fill="#5A4A3E" font-size="11.5" letter-spacing="1.6">STARS EARNED</text>
-<text class="mono" x="1206" y="147" text-anchor="end" fill="#1C1612" font-size="20" font-weight="700">241</text>
+<text class="mono" x="1206" y="147" text-anchor="end" fill="#1C1612" font-size="20" font-weight="700">240</text>
 <line x1="928" y1="168" x2="1206" y2="168" stroke="#D9CBB8"/>
 <rect x="928" y="170" width="3" height="17" rx="1.5" fill="#3D8A66"/>
 <text class="mono" x="940" y="183" fill="#5A4A3E" font-size="11.5" letter-spacing="1.6">FOLLOWERS</text>
@@ -193,9 +193,9 @@
 <text class="mono" x="1206" y="258" text-anchor="end" fill="#1C1612" font-size="20" font-weight="700">2018</text>
 <line x1="928" y1="264" x2="1206" y2="264" stroke="#D9CBB8"/>
 <text class="mono" x="928" y="280" fill="#8A7868" font-size="10.5" letter-spacing="2.2">ACTIVITY · LAST 40 WEEKS</text>
-<polygon points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,322.0 977.9,321.7 985.0,321.6 992.2,322.0 999.3,322.0 1006.4,321.5 1013.5,321.6 1020.7,322.0 1027.8,322.0 1034.9,321.8 1042.1,322.0 1049.2,321.9 1056.3,322.0 1063.4,322.0 1070.6,322.0 1077.7,322.0 1084.8,321.9 1091.9,322.0 1099.1,322.0 1106.2,321.9 1113.3,322.0 1120.5,321.6 1127.6,322.0 1134.7,322.0 1141.8,322.0 1149.0,322.0 1156.1,319.6 1163.2,278.0 1170.4,314.8 1177.5,321.9 1184.6,319.7 1191.7,319.5 1198.9,317.5 1206.0,322.0 1206.0,322.0 928.0,322.0" fill="#A86A22" opacity="0.14"/>
-<polyline points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,322.0 977.9,321.7 985.0,321.6 992.2,322.0 999.3,322.0 1006.4,321.5 1013.5,321.6 1020.7,322.0 1027.8,322.0 1034.9,321.8 1042.1,322.0 1049.2,321.9 1056.3,322.0 1063.4,322.0 1070.6,322.0 1077.7,322.0 1084.8,321.9 1091.9,322.0 1099.1,322.0 1106.2,321.9 1113.3,322.0 1120.5,321.6 1127.6,322.0 1134.7,322.0 1141.8,322.0 1149.0,322.0 1156.1,319.6 1163.2,278.0 1170.4,314.8 1177.5,321.9 1184.6,319.7 1191.7,319.5 1198.9,317.5 1206.0,322.0" fill="none" stroke="url(#spark)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="1206.0" cy="322.0" r="3.2" fill="#A86A22"><animate attributeName="r" values="3.2;4.8;3.2" dur="2s" repeatCount="indefinite"/></circle>
+<polygon points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,321.7 977.9,321.6 985.0,322.0 992.2,322.0 999.3,321.5 1006.4,321.6 1013.5,322.0 1020.7,322.0 1027.8,321.8 1034.9,322.0 1042.1,321.9 1049.2,322.0 1056.3,322.0 1063.4,322.0 1070.6,322.0 1077.7,321.9 1084.8,322.0 1091.9,322.0 1099.1,321.9 1106.2,322.0 1113.3,321.6 1120.5,322.0 1127.6,322.0 1134.7,322.0 1141.8,322.0 1149.0,319.6 1156.1,278.0 1163.2,314.8 1170.4,321.9 1177.5,319.7 1184.6,319.5 1191.7,317.5 1198.9,322.0 1206.0,321.8 1206.0,322.0 928.0,322.0" fill="#A86A22" opacity="0.14"/>
+<polyline points="928.0,322.0 935.1,322.0 942.3,322.0 949.4,322.0 956.5,322.0 963.6,322.0 970.8,321.7 977.9,321.6 985.0,322.0 992.2,322.0 999.3,321.5 1006.4,321.6 1013.5,322.0 1020.7,322.0 1027.8,321.8 1034.9,322.0 1042.1,321.9 1049.2,322.0 1056.3,322.0 1063.4,322.0 1070.6,322.0 1077.7,321.9 1084.8,322.0 1091.9,322.0 1099.1,321.9 1106.2,322.0 1113.3,321.6 1120.5,322.0 1127.6,322.0 1134.7,322.0 1141.8,322.0 1149.0,319.6 1156.1,278.0 1163.2,314.8 1170.4,321.9 1177.5,319.7 1184.6,319.5 1191.7,317.5 1198.9,322.0 1206.0,321.8" fill="none" stroke="url(#spark)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1206.0" cy="321.8" r="3.2" fill="#A86A22"><animate attributeName="r" values="3.2;4.8;3.2" dur="2s" repeatCount="indefinite"/></circle>
 </g>
 <rect x="0.75" y="0.75" width="1278.5" height="398.5" rx="21.5" fill="none" stroke="#B9A58C" stroke-width="1.5"/>
 </g></svg>

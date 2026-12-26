@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:35:31Z",
+ "generated_at": "2026-12-26T10:00:37Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
@@ -11,7 +11,7 @@
   "forked_repos": 20,
   "pull_requests": 54,
   "issues": 14,
-  "stars_received": 241,
+  "stars_received": 240,
   "forks_received": 13
  },
  "contributions": {
@@ -2252,6 +2252,12 @@
     "contributionCount": 2,
     "weekday": 5,
     "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-26",
+    "contributionCount": 0,
+    "weekday": 6,
+    "color": "#ebedf0"
    }
   ]
  },
@@ -2291,7 +2297,7 @@
    "description": "Two hundred and one agent skills and ten checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board. Installable as a Claude Code plugin.",
    "url": "https://github.com/Esmail-sarhadi/esp32-agent-skills",
    "homepage": "https://esmail-sarhadi.github.io/esp32-agent-skills/",
-   "stars": 17,
+   "stars": 16,
    "forks": 8,
    "fork": false,
    "archived": false,
@@ -2822,10 +2828,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 85,
-   "pushed_at": "2026-12-24T10:53:08Z",
+   "commits": 86,
+   "pushed_at": "2026-12-25T11:01:46Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 1088
+   "kb": 1141
   },
   {
    "name": "resume-html-css",
