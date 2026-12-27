@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T10:00:37Z",
+ "generated_at": "2026-12-27T10:18:44Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
@@ -15,12 +15,12 @@
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 850,
-  "last_year_commits": 762,
+  "last_year_total": 852,
+  "last_year_commits": 764,
   "last_year_prs": 34,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 38,
+  "active_days_last_year": 39,
   "years": [
    2026,
    2025,
@@ -33,48 +33,6 @@
    2018
   ],
   "calendar": [
-   {
-    "date": "2025-12-21",
-    "contributionCount": 0,
-    "weekday": 0,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-22",
-    "contributionCount": 0,
-    "weekday": 1,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-23",
-    "contributionCount": 0,
-    "weekday": 2,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-24",
-    "contributionCount": 0,
-    "weekday": 3,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-25",
-    "contributionCount": 0,
-    "weekday": 4,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-26",
-    "contributionCount": 0,
-    "weekday": 5,
-    "color": "#ebedf0"
-   },
-   {
-    "date": "2025-12-27",
-    "contributionCount": 0,
-    "weekday": 6,
-    "color": "#ebedf0"
-   },
    {
     "date": "2025-12-28",
     "contributionCount": 0,
@@ -2258,6 +2216,12 @@
     "contributionCount": 0,
     "weekday": 6,
     "color": "#ebedf0"
+   },
+   {
+    "date": "2026-12-27",
+    "contributionCount": 2,
+    "weekday": 0,
+    "color": "#9be9a8"
    }
   ]
  },
@@ -2275,12 +2239,12 @@
    "C#": 1
   },
   "by_bytes": {
-   "TypeScript": 55830596,
+   "TypeScript": 55870033,
    "JavaScript": 5848426,
    "Python": 4215870,
-   "HTML": 2490704,
+   "HTML": 2495240,
    "Kotlin": 887306,
-   "CSS": 442729,
+   "CSS": 463154,
    "C++": 270181,
    "Shell": 218399,
    "C": 98233,
@@ -2828,10 +2792,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 86,
-   "pushed_at": "2026-12-25T11:01:46Z",
+   "commits": 87,
+   "pushed_at": "2026-12-26T10:34:09Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 1141
+   "kb": 1193
   },
   {
    "name": "resume-html-css",
@@ -4321,12 +4285,12 @@
     {
      "name": "TypeScript",
      "color": "#3178c6",
-     "size": 53625
+     "size": 93062
     },
     {
      "name": "CSS",
      "color": "#663399",
-     "size": 31594
+     "size": 52019
     },
     {
      "name": "Python",
@@ -4336,16 +4300,16 @@
     {
      "name": "HTML",
      "color": "#e34c26",
-     "size": 784
+     "size": 5320
     }
    ],
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 8,
-   "pushed_at": "2026-12-12T08:12:41Z",
+   "commits": 10,
+   "pushed_at": "2026-12-26T21:12:35Z",
    "created_at": "2026-12-11T17:02:40Z",
-   "kb": 138896
+   "kb": 139393
   },
   {
    "name": "frameyar",
