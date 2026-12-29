@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-27T10:18:44Z",
+ "generated_at": "2026-12-29T11:00:01Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
   "created": "2018-12-09",
   "followers": 23,
-  "following": 7,
-  "public_repos": 100,
-  "own_repos": 80,
-  "forked_repos": 20,
-  "pull_requests": 54,
+  "following": 8,
+  "public_repos": 103,
+  "own_repos": 82,
+  "forked_repos": 21,
+  "pull_requests": 55,
   "issues": 14,
-  "stars_received": 240,
+  "stars_received": 241,
   "forks_received": 13
  },
  "contributions": {
-  "last_year_total": 852,
-  "last_year_commits": 764,
-  "last_year_prs": 34,
+  "last_year_total": 860,
+  "last_year_commits": 768,
+  "last_year_prs": 35,
   "last_year_issues": 12,
   "last_year_reviews": 0,
-  "active_days_last_year": 39,
+  "active_days_last_year": 41,
   "years": [
    2026,
    2025,
@@ -2222,6 +2222,18 @@
     "contributionCount": 2,
     "weekday": 0,
     "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-28",
+    "contributionCount": 6,
+    "weekday": 1,
+    "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-29",
+    "contributionCount": 2,
+    "weekday": 2,
+    "color": "#9be9a8"
    }
   ]
  },
@@ -2230,29 +2242,30 @@
    "HTML": 40,
    "Python": 12,
    "C++": 12,
-   "JavaScript": 3,
+   "JavaScript": 4,
    "TypeScript": 3,
    "Kotlin": 2,
+   "CSS": 2,
    "C": 2,
-   "CSS": 1,
    "Astro": 1,
    "C#": 1
   },
   "by_bytes": {
    "TypeScript": 55870033,
-   "JavaScript": 5848426,
+   "JavaScript": 6421499,
    "Python": 4215870,
-   "HTML": 2495240,
+   "HTML": 2522913,
    "Kotlin": 887306,
-   "CSS": 463154,
+   "CSS": 491359,
+   "Shell": 288271,
    "C++": 270181,
-   "Shell": 218399,
    "C": 98233,
    "Astro": 77795,
+   "PowerShell": 29646,
    "C#": 23758,
    "Dockerfile": 18902,
-   "PowerShell": 15501,
-   "PHP": 3516
+   "PHP": 3516,
+   "Batchfile": 1608
   }
  },
  "repos": [
@@ -2261,7 +2274,7 @@
    "description": "Two hundred and one agent skills and ten checkers that stop AI coding agents from writing ESP32 firmware that compiles and then kills the board. Installable as a Claude Code plugin.",
    "url": "https://github.com/Esmail-sarhadi/esp32-agent-skills",
    "homepage": "https://esmail-sarhadi.github.io/esp32-agent-skills/",
-   "stars": 16,
+   "stars": 17,
    "forks": 8,
    "fork": false,
    "archived": false,
@@ -2792,10 +2805,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 87,
-   "pushed_at": "2026-12-26T10:34:09Z",
+   "commits": 88,
+   "pushed_at": "2026-12-28T12:21:46Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 1193
+   "kb": 1227
   },
   {
    "name": "resume-html-css",
@@ -4271,6 +4284,141 @@
    "kb": 397
   },
   {
+   "name": "Polygate",
+   "description": "A free model gateway for Windows and Linux with WARP, proxy pool and Relay. With Unlimited use of OpenCode and Kilo",
+   "url": "https://github.com/Esmail-sarhadi/Polygate",
+   "homepage": "",
+   "stars": 0,
+   "forks": 0,
+   "fork": true,
+   "archived": false,
+   "language": "TypeScript",
+   "language_color": "#3178c6",
+   "languages": [
+    {
+     "name": "TypeScript",
+     "color": "#3178c6",
+     "size": 5013066
+    },
+    {
+     "name": "Python",
+     "color": "#3572A5",
+     "size": 503372
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 157179
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "size": 102212
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 22797
+    },
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 22145
+    }
+   ],
+   "topics": [],
+   "license": "AGPL-3.0",
+   "release": null,
+   "commits": 305,
+   "pushed_at": "2026-12-29T07:18:15Z",
+   "created_at": "2026-12-29T06:29:28Z",
+   "kb": 51566
+  },
+  {
+   "name": "workbuddy-proxy",
+   "description": "Fork of workbuddy-proxy 1.0.17: zero-credit models before any credit is spent, least-recently-used account pool, pool-wide check-in and a capacity-aware Anthropic shim for Claude Code.",
+   "url": "https://github.com/Esmail-sarhadi/workbuddy-proxy",
+   "homepage": "https://workbuddy-proxy-free-first.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "JavaScript",
+   "language_color": "#f1e05a",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 547311
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "size": 69872
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "size": 14145
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "size": 1608
+    }
+   ],
+   "topics": [
+    "anthropic",
+    "claude-code",
+    "llm",
+    "openai",
+    "proxy",
+    "workbuddy"
+   ],
+   "license": "MIT",
+   "release": null,
+   "commits": 2,
+   "pushed_at": "2026-12-28T04:32:45Z",
+   "created_at": "2026-12-28T04:32:35Z",
+   "kb": 259
+  },
+  {
+   "name": "workbuddy-proxy-site",
+   "description": "Bilingual landing page for workbuddy-proxy Free-First — ready to deploy on Vercel.",
+   "url": "https://github.com/Esmail-sarhadi/workbuddy-proxy-site",
+   "homepage": "https://workbuddy-proxy-free-first.vercel.app",
+   "stars": 0,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "CSS",
+   "language_color": "#663399",
+   "languages": [
+    {
+     "name": "CSS",
+     "color": "#663399",
+     "size": 28205
+    },
+    {
+     "name": "HTML",
+     "color": "#e34c26",
+     "size": 27673
+    },
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 25762
+    }
+   ],
+   "topics": [],
+   "license": null,
+   "release": null,
+   "commits": 2,
+   "pushed_at": "2026-12-28T04:28:29Z",
+   "created_at": "2026-12-28T04:27:51Z",
+   "kb": 24
+  },
+  {
    "name": "frameyar-site",
    "description": "Frameyar (فریم‌یار) — bilingual marketing site for the Persian-first HTML-to-video studio",
    "url": "https://github.com/Esmail-sarhadi/frameyar-site",
@@ -5173,9 +5321,9 @@
    "license": "NOASSERTION",
    "release": null,
    "commits": 403,
-   "pushed_at": "2026-10-31T11:10:11Z",
+   "pushed_at": "2026-12-29T06:29:33Z",
    "created_at": "2026-10-31T10:03:32Z",
-   "kb": 1405
+   "kb": 1399
   },
   {
    "name": "water-war-contract",
