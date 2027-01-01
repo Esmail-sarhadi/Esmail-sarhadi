@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T11:00:01Z",
+ "generated_at": "2027-01-01T11:07:21Z",
  "user": {
   "login": "Esmail-sarhadi",
   "name": "Esmail Sarhadi",
   "created": "2018-12-09",
-  "followers": 23,
-  "following": 8,
+  "followers": 24,
+  "following": 9,
   "public_repos": 103,
   "own_repos": 82,
   "forked_repos": 21,
   "pull_requests": 55,
   "issues": 14,
-  "stars_received": 241,
+  "stars_received": 242,
   "forks_received": 13
  },
  "contributions": {
@@ -22,6 +22,7 @@
   "last_year_reviews": 0,
   "active_days_last_year": 41,
   "years": [
+   2027,
    2026,
    2025,
    2024,
@@ -2234,6 +2235,24 @@
     "contributionCount": 2,
     "weekday": 2,
     "color": "#9be9a8"
+   },
+   {
+    "date": "2026-12-30",
+    "contributionCount": 0,
+    "weekday": 3,
+    "color": "#ebedf0"
+   },
+   {
+    "date": "2026-12-31",
+    "contributionCount": 0,
+    "weekday": 4,
+    "color": "#ebedf0"
+   },
+   {
+    "date": "2027-01-01",
+    "contributionCount": 0,
+    "weekday": 5,
+    "color": "#ebedf0"
    }
   ]
  },
@@ -2805,10 +2824,10 @@
    "topics": [],
    "license": null,
    "release": null,
-   "commits": 88,
-   "pushed_at": "2026-12-28T12:21:46Z",
+   "commits": 89,
+   "pushed_at": "2026-12-31T11:31:08Z",
    "created_at": "2024-07-07T10:13:39Z",
-   "kb": 1227
+   "kb": 1193
   },
   {
    "name": "resume-html-css",
@@ -3852,6 +3871,54 @@
    "kb": 104
   },
   {
+   "name": "workbuddy-proxy",
+   "description": "Fork of workbuddy-proxy 1.0.17: zero-credit models before any credit is spent, least-recently-used account pool, pool-wide check-in and a capacity-aware Anthropic shim for Claude Code.",
+   "url": "https://github.com/Esmail-sarhadi/workbuddy-proxy",
+   "homepage": "https://workbuddy-proxy-free-first.vercel.app",
+   "stars": 1,
+   "forks": 0,
+   "fork": false,
+   "archived": false,
+   "language": "JavaScript",
+   "language_color": "#f1e05a",
+   "languages": [
+    {
+     "name": "JavaScript",
+     "color": "#f1e05a",
+     "size": 547311
+    },
+    {
+     "name": "Shell",
+     "color": "#89e051",
+     "size": 69872
+    },
+    {
+     "name": "PowerShell",
+     "color": "#012456",
+     "size": 14145
+    },
+    {
+     "name": "Batchfile",
+     "color": "#C1F12E",
+     "size": 1608
+    }
+   ],
+   "topics": [
+    "anthropic",
+    "claude-code",
+    "llm",
+    "openai",
+    "proxy",
+    "workbuddy"
+   ],
+   "license": "MIT",
+   "release": null,
+   "commits": 2,
+   "pushed_at": "2026-12-28T04:32:45Z",
+   "created_at": "2026-12-28T04:32:35Z",
+   "kb": 259
+  },
+  {
    "name": "AutoZcoder",
    "description": "A self-hosted gateway for the ZCode coding-plan API (GLM-5.4 - GLM-5.3-Flash), bundled with an account generator",
    "url": "https://github.com/Esmail-sarhadi/AutoZcoder",
@@ -4333,54 +4400,6 @@
    "pushed_at": "2026-12-29T07:18:15Z",
    "created_at": "2026-12-29T06:29:28Z",
    "kb": 51566
-  },
-  {
-   "name": "workbuddy-proxy",
-   "description": "Fork of workbuddy-proxy 1.0.17: zero-credit models before any credit is spent, least-recently-used account pool, pool-wide check-in and a capacity-aware Anthropic shim for Claude Code.",
-   "url": "https://github.com/Esmail-sarhadi/workbuddy-proxy",
-   "homepage": "https://workbuddy-proxy-free-first.vercel.app",
-   "stars": 0,
-   "forks": 0,
-   "fork": false,
-   "archived": false,
-   "language": "JavaScript",
-   "language_color": "#f1e05a",
-   "languages": [
-    {
-     "name": "JavaScript",
-     "color": "#f1e05a",
-     "size": 547311
-    },
-    {
-     "name": "Shell",
-     "color": "#89e051",
-     "size": 69872
-    },
-    {
-     "name": "PowerShell",
-     "color": "#012456",
-     "size": 14145
-    },
-    {
-     "name": "Batchfile",
-     "color": "#C1F12E",
-     "size": 1608
-    }
-   ],
-   "topics": [
-    "anthropic",
-    "claude-code",
-    "llm",
-    "openai",
-    "proxy",
-    "workbuddy"
-   ],
-   "license": "MIT",
-   "release": null,
-   "commits": 2,
-   "pushed_at": "2026-12-28T04:32:45Z",
-   "created_at": "2026-12-28T04:32:35Z",
-   "kb": 259
   },
   {
    "name": "workbuddy-proxy-site",

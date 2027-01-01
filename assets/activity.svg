@@ -20,7 +20,7 @@
 <g clip-path="url(#c)">
 <rect width="1280" height="593" fill="url(#bg)"/>
 <rect width="1280" height="593" fill="url(#p)"/>
-<g class="a"><text class="mono" x="22" y="36" fill="#E9B872" font-size="11.5" letter-spacing="3">CONTRIBUTIONS · LAST 12 MONTHS</text><text class="mono" x="22" y="64" fill="#F4EDE2" font-size="22" font-weight="700">860 contributions in the last year</text><text class="mono" x="1258" y="36" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11" letter-spacing="2">2025-12-28 → 2026-12-29</text></g>
+<g class="a"><text class="mono" x="22" y="36" fill="#E9B872" font-size="11.5" letter-spacing="3">CONTRIBUTIONS · LAST 12 MONTHS</text><text class="mono" x="22" y="64" fill="#F4EDE2" font-size="22" font-weight="700">860 contributions in the last year</text><text class="mono" x="1258" y="36" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="11" letter-spacing="2">2025-12-28 → 2027-01-01</text></g>
 <text class="mono" x="54" y="129.3" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="9.5">Mon</text>
 <text class="mono" x="54" y="157.9" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="9.5">Wed</text>
 <text class="mono" x="54" y="186.5" text-anchor="end" fill="rgba(244,237,226,.50)" font-size="9.5">Fri</text>
@@ -36,6 +36,7 @@
 <text class="mono" x="619.7" y="96" fill="rgba(244,237,226,.50)" font-size="10">Oct</text>
 <text class="mono" x="691.2" y="96" fill="rgba(244,237,226,.50)" font-size="10">Nov</text>
 <text class="mono" x="748.4000000000001" y="96" fill="rgba(244,237,226,.50)" font-size="10">Dec</text>
+<text class="mono" x="805.6" y="96" fill="rgba(244,237,226,.50)" font-size="10">Jan</text>
 <rect class="cell" style="animation-delay:0.15s" x="62.0" y="104.0" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2025-12-28: 0 contributions</title></rect>
 <rect class="cell" style="animation-delay:0.15s" x="62.0" y="118.3" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2025-12-29: 0 contributions</title></rect>
 <rect class="cell" style="animation-delay:0.16s" x="62.0" y="132.6" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2025-12-30: 0 contributions</title></rect>
@@ -403,6 +404,9 @@
 <rect class="cell" style="animation-delay:1.61s" x="805.6" y="104.0" width="12.5" height="12.5" rx="3" fill="#4A3216"><title>2026-12-27: 2 contributions</title></rect>
 <rect class="cell" style="animation-delay:1.61s" x="805.6" y="118.3" width="12.5" height="12.5" rx="3" fill="#8A5A22"><title>2026-12-28: 6 contributions</title></rect>
 <rect class="cell" style="animation-delay:1.61s" x="805.6" y="132.6" width="12.5" height="12.5" rx="3" fill="#4A3216"><title>2026-12-29: 2 contributions</title></rect>
+<rect class="cell" style="animation-delay:1.62s" x="805.6" y="146.9" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2026-12-30: 0 contributions</title></rect>
+<rect class="cell" style="animation-delay:1.62s" x="805.6" y="161.2" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2026-12-31: 0 contributions</title></rect>
+<rect class="cell" style="animation-delay:1.63s" x="805.6" y="175.5" width="12.5" height="12.5" rx="3" fill="rgba(255,255,255,.055)"><title>2027-01-01: 0 contributions</title></rect>
 <text class="mono" x="62" y="238.10000000000002" fill="rgba(244,237,226,.50)" font-size="10">Less</text>
 <rect x="96" y="230.10000000000002" width="10" height="10" rx="2.5" fill="rgba(255,255,255,.055)"/>
 <rect x="111" y="230.10000000000002" width="10" height="10" rx="2.5" fill="#4A3216"/>
@@ -415,21 +419,21 @@
 <rect x="1052" y="98" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="1052" y="94" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="1052" y="94" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="1052.5" y="94.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="1066" y="113" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">COMMITS</text><text class="mono" x="1066" y="134" fill="#F4EDE2" font-size="18" font-weight="700">768</text>
 <rect x="852" y="160" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="852" y="156" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="852" y="156" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="852.5" y="156.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="866" y="175" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">PULL REQUESTS</text><text class="mono" x="866" y="196" fill="#F4EDE2" font-size="18" font-weight="700">35</text>
 <rect x="1052" y="160" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="1052" y="156" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="1052" y="156" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="1052.5" y="156.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="1066" y="175" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">PUBLIC PROJECTS</text><text class="mono" x="1066" y="196" fill="#F4EDE2" font-size="18" font-weight="700">82</text>
-<rect x="852" y="222" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="852" y="218" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="852" y="218" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="852.5" y="218.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="866" y="237" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">STARS EARNED</text><text class="mono" x="866" y="258" fill="#F4EDE2" font-size="18" font-weight="700">241</text>
+<rect x="852" y="222" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="852" y="218" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="852" y="218" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="852.5" y="218.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="866" y="237" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">STARS EARNED</text><text class="mono" x="866" y="258" fill="#F4EDE2" font-size="18" font-weight="700">242</text>
 <rect x="1052" y="222" width="186" height="50" rx="14" fill="#000" opacity="0.3" filter="url(#blur8)"/><rect x="1052" y="218" width="186" height="50" rx="14" fill="#2E231D" fill-opacity="0.92"/><rect x="1052" y="218" width="186" height="50" rx="14" fill="url(#glassHi)"/><rect x="1052.5" y="218.5" width="185" height="49" rx="13.5" fill="none" stroke="rgba(255,236,210,.30)"/><text class="mono" x="1066" y="237" fill="rgba(244,237,226,.50)" font-size="10" letter-spacing="1.4">PEAK DAY</text><text class="mono" x="1066" y="258" fill="#F4EDE2" font-size="13" font-weight="700">11-03 · 503</text>
 <line x1="852" y1="294" x2="1258" y2="294" stroke="rgba(255,236,210,.30)"/><text class="mono" x="852" y="320" fill="#E9B872" font-size="11.5" letter-spacing="3">TRACK RECORD</text>
 <line class="line" x1="859" y1="338" x2="859" y2="530" stroke="#E9B872" stroke-width="2"/>
 <circle class="pulse" style="animation-delay:0.60s" cx="859" cy="342" r="5" fill="#E9B872"/><circle cx="859" cy="342" r="9" fill="none" stroke="#E9B872" stroke-opacity="0.35"/><text class="mono" x="881" y="346" fill="#E9B872" font-size="13" font-weight="700">2018</text><text class="mono" x="921" y="346" fill="#F4EDE2" font-size="13" font-weight="700">Joined GitHub</text>
 <text class="sans" x="921" y="362" fill="rgba(244,237,226,.72)" font-size="11">Account created in December 2018.</text>
 <circle class="pulse" style="animation-delay:0.72s" cx="859" cy="406" r="5" fill="#E9B872"/><circle cx="859" cy="406" r="9" fill="none" stroke="#E9B872" stroke-opacity="0.35"/><text class="mono" x="881" y="410" fill="#E9B872" font-size="13" font-weight="700">2024</text><text class="mono" x="921" y="410" fill="#F4EDE2" font-size="13" font-weight="700">Back catalogue published</text>
-<text class="sans" x="921" y="426" fill="rgba(244,237,226,.72)" font-size="11">49 public repositories in one year: ESP32 web servers, LoRa</text>
-<text class="sans" x="921" y="441" fill="rgba(244,237,226,.72)" font-size="11">links, NMEA and SNMP tooling, LoRa-to-ThingSpeak</text>
+<text class="sans" x="921" y="426" fill="rgba(244,237,226,.72)" font-size="11">49 public repositories in one year: ESP32 web servers, LoRa links,</text>
+<text class="sans" x="921" y="441" fill="rgba(244,237,226,.72)" font-size="11">NMEA and SNMP tooling, LoRa-to-ThingSpeak networks.</text>
 <circle class="pulse" style="animation-delay:0.84s" cx="859" cy="470" r="5" fill="#E9B872"/><circle cx="859" cy="470" r="9" fill="none" stroke="#E9B872" stroke-opacity="0.35"/><text class="mono" x="881" y="474" fill="#E9B872" font-size="13" font-weight="700">2025</text><text class="mono" x="921" y="474" fill="#F4EDE2" font-size="13" font-weight="700">Industrial and product work</text>
 <text class="sans" x="921" y="490" fill="rgba(244,237,226,.72)" font-size="11">RS-485 drive control, an SNMP agent, the ENC28J60 driver,</text>
 <text class="sans" x="921" y="505" fill="rgba(244,237,226,.72)" font-size="11">dashboards and self-hosted services.</text>
 <circle class="pulse" style="animation-delay:0.96s" cx="859" cy="534" r="5" fill="#E9B872"/><circle cx="859" cy="534" r="9" fill="none" stroke="#E9B872" stroke-opacity="0.35"/><text class="mono" x="881" y="538" fill="#E9B872" font-size="13" font-weight="700">2026</text><text class="mono" x="921" y="538" fill="#F4EDE2" font-size="13" font-weight="700">Agents meet hardware</text>
-<text class="sans" x="921" y="554" fill="rgba(244,237,226,.72)" font-size="11">esp32-agent-skills with a v2.0 release, its showcase site,</text>
-<text class="sans" x="921" y="569" fill="rgba(244,237,226,.72)" font-size="11">self-hosted gateways and a verified-solutions test harness.</text>
+<text class="sans" x="921" y="554" fill="rgba(244,237,226,.72)" font-size="11">esp32-agent-skills with a v2.0 release, its showcase site, self-hosted</text>
+<text class="sans" x="921" y="569" fill="rgba(244,237,226,.72)" font-size="11">gateways and a verified-solutions test harness.</text>
 </g>
 <rect x="0.75" y="0.75" width="1278.5" height="591.5" rx="21.5" fill="none" stroke="rgba(255,236,210,.30)" stroke-width="1.5"/>
 </g></svg>
